@@ -23,7 +23,7 @@ a:hover{color:var(--blue)}
 .w{max-width:1200px;margin:0 auto;padding:0 20px}
 @media (max-width:640px){.w{padding:0 14px}}
 sub{font-size:.72em;line-height:0}
-img{max-width:100%}
+img{max-width:100%;height:auto}
 .ph{background:#fff4dc;color:#8a5a00;padding:0 5px;border-radius:2px;font-size:.92em}
 .tag{display:inline-block;font-size:12px;background:#fff4dc;color:#a06a00;padding:0 6px;border-radius:2px;margin-right:6px;line-height:1.7;vertical-align:1px}
 
@@ -172,11 +172,11 @@ html[data-lang="en"] .intro p{text-indent:0}
 
 /* ---------- Research ---------- */
 .rlist{display:grid;gap:22px}
-.ritem{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;border:1px solid var(--line);padding:20px;background:#fff}
-@media (max-width:760px){.ritem{grid-template-columns:1fr}}
-.ritem .pic{aspect-ratio:4/3;background:var(--blue-pale);border:1px dashed #b9c6d8;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:#7d8da3;font-size:13px}
-.ritem .pic.has-fig{position:relative;padding:0;border:1px solid #d5e1f0;border-radius:3px;background:#f7faff;overflow:hidden;cursor:zoom-in;width:100%;transition:border-color .18s,box-shadow .18s}
-.ritem .pic.has-fig img{width:100%;height:100%;object-fit:cover;display:block}
+.ritem{display:grid;grid-template-columns:280px minmax(0,1fr);gap:24px;align-items:start;border:1px solid var(--line);padding:20px;background:#fff}
+@media (max-width:760px){.ritem{grid-template-columns:minmax(0,1fr)}}
+.ritem .pic{aspect-ratio:4/3;background:var(--blue-pale);border:1px dashed #b9c6d8;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:#7d8da3;font-size:13px;min-width:0;max-width:100%}
+.ritem .pic.has-fig{position:relative;display:block;align-self:start;padding:0;margin:0;border:1px solid #d5e1f0;border-radius:4px;background:#f7faff;overflow:hidden;cursor:zoom-in;width:100%;min-width:0;max-width:100%;aspect-ratio:4/3;appearance:none;-webkit-appearance:none;transition:border-color .18s,box-shadow .18s}
+.ritem .pic.has-fig img{width:100%;height:100%;max-width:100%;object-fit:contain;display:block}
 .ritem .pic.has-fig:hover,.ritem .pic.has-fig:focus-visible{border-color:var(--blue);box-shadow:0 4px 14px rgba(11,79,160,.16)}
 .ritem .pic.has-fig .zoom-tip{position:absolute;right:6px;bottom:6px;width:24px;height:24px;border-radius:50%;background:rgba(6,44,90,.72);color:#fff;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .18s}
 .ritem .pic.has-fig:hover .zoom-tip,.ritem .pic.has-fig:focus-visible .zoom-tip{opacity:1}
@@ -214,12 +214,13 @@ a.plain-link{color:var(--blue)}
 .grp>h2{font-size:19px;color:var(--blue);margin:0 0 4px;padding-left:10px;border-left:4px solid var(--blue);line-height:1.3}
 .year{margin:16px 0 8px;font-size:15px;color:var(--blue-dark);font-weight:700}
 .year span{font-weight:400;color:var(--muted);font-size:13px;margin-left:6px}
-.members{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
-.mem{text-align:center;font-size:13px;color:var(--muted);background:#fff;border:1px solid var(--line);padding:12px 10px}
-.mem .av{aspect-ratio:3/4;max-width:110px;margin:0 auto 8px;border:1px dashed #b9c6d8;background:#f1f4f8;display:flex;align-items:center;justify-content:center;color:#9aa8bb}
-.mem .av.has-photo{border:1px solid #d5e1f0;border-radius:2px;overflow:hidden;background:#f4f6f9}
+.members{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:18px}
+.mem{text-align:center;font-size:13px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:3px;padding:14px 12px;transition:border-color .18s,box-shadow .18s}
+.mem:hover{border-color:#c3d4ea;box-shadow:0 4px 12px rgba(11,79,160,.08)}
+.mem .av{width:110px;height:147px;aspect-ratio:3/4;margin:0 auto 10px;border:1px dashed #b9c6d8;background:#f1f4f8;display:flex;align-items:center;justify-content:center;color:#9aa8bb}
+.mem .av.has-photo{display:block;border:1px solid #d5e1f0;border-radius:3px;overflow:hidden;background:#f4f6f9}
 .mem .av.has-photo img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
-.mem b{display:block;color:var(--text);font-weight:700;font-size:14.5px}
+.mem b{display:block;color:var(--text);font-weight:700;font-size:15px;margin-bottom:2px}
 .howto{margin-top:26px;font-size:13.5px;color:var(--muted);background:var(--bg);padding:12px 16px;border-left:3px solid var(--line)}
 
 /* ---------- Publications ---------- */

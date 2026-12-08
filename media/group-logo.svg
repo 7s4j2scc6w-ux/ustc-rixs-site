@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="USTC High-Resolution RIXS Research Group Emblem">
+  <circle cx="50" cy="50" r="46.6" fill="#ffffff" stroke="#0b4fa0" stroke-width="2.6"/>
+  <g transform="translate(50,50)">
+    <path d="M 0,0 C 12.42,-7.23 36.59,-19.87 39.30,0 C 36.59,19.87 12.42,7.23 0,0 Z" fill="#e7a614" transform="rotate(-135)"/>
+    <path d="M 0,0 C 12.42,-7.23 36.59,-19.87 39.30,0 C 36.59,19.87 12.42,7.23 0,0 Z" fill="#e7a614" transform="rotate(45)"/>
+    <path d="M 0,0 C 12.42,-7.23 36.59,-19.87 39.30,0 C 36.59,19.87 12.42,7.23 0,0 Z" fill="#0b4fa0" transform="rotate(-45)"/>
+    <path d="M 0,0 C 12.42,-7.23 36.59,-19.87 39.30,0 C 36.59,19.87 12.42,7.23 0,0 Z" fill="#0b4fa0" transform="rotate(135)"/>
+  </g>
+</svg>

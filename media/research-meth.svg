@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Micro and nano RIXS optical spectrometer geometry with 15 meV ultrahigh energy resolution spectrum">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9fbff"/>
+      <stop offset="100%" stop-color="#eaf1fa"/>
+    </linearGradient>
+    
+    <linearGradient id="inBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e7a614" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#e7a614" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#e7a614" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="mirrorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3579c6"/>
+      <stop offset="50%" stop-color="#0b4fa0"/>
+      <stop offset="100%" stop-color="#062c5a"/>
+    </linearGradient>
+    <radialGradient id="focalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#f7ce5e" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#e7a614" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e7a614" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="specFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b4fa0" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0b4fa0" stop-opacity="0.03"/>
+    </linearGradient>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#062c5a"/>
+    </marker>
+    <marker id="arrGold2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b87d00"/>
+    </marker>
+    
+  </defs>
+  <rect width="800" height="600" fill="url(#canvasBg)"/>
+  
+    <rect x="28" y="26" width="744" height="332" rx="14" fill="#ffffff" stroke="#d5e1f0" stroke-width="1.6"/>
+    <text x="52" y="60" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="22" font-weight="700" fill="#062c5a">Micro/Nano-RIXS Spectrometer</text>
+    <text x="748" y="60" text-anchor="end" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#556880">I21 / HALF</text>
+
+    <polygon points="214.0,237.0 288.0,281.0 288.0,293.0 214.0,249.0" fill="#062c5a"/><polygon points="358.0,235.0 288.0,281.0 288.0,293.0 358.0,247.0" fill="#083b78"/><polygon points="284.0,191.0 358.0,235.0 288.0,281.0 214.0,237.0" fill="#dce9f9" stroke="#0b4fa0" stroke-width="2.1"/><line x1="302.5" y1="202.0" x2="232.5" y2="248.0" stroke="#0b4fa0" stroke-opacity="0.48" stroke-width="1.25"/><line x1="266.5" y1="202.5" x2="340.5" y2="246.5" stroke="#0b4fa0" stroke-opacity="0.48" stroke-width="1.25"/><line x1="321.0" y1="213.0" x2="251.0" y2="259.0" stroke="#0b4fa0" stroke-opacity="0.48" stroke-width="1.25"/><line x1="249.0" y1="214.0" x2="323.0" y2="258.0" stroke="#0b4fa0" stroke-opacity="0.48" stroke-width="1.25"/><line x1="339.5" y1="224.0" x2="269.5" y2="270.0" stroke="#0b4fa0" stroke-opacity="0.48" stroke-width="1.25"/><line x1="231.5" y1="225.5" x2="305.5" y2="269.5" stroke="#0b4fa0" stroke-opacity="0.48" stroke-width="1.25"/>
+
+    <polygon points="40,220 146,220 146,252 40,252" fill="url(#inBeam)"/>
+    <polygon points="158,220 286,233.5 286,238.5 158,252" fill="url(#inBeam)"/>
+    <path d="M 42.0,236.0 L 43.1,236.2 L 44.2,236.8 L 45.3,237.6 L 46.4,238.4 L 47.4,239.2 L 48.5,239.6 L 49.6,239.5 L 50.7,238.8 L 51.8,237.6 L 52.9,236.0 L 54.0,234.1 L 55.1,232.2 L 56.2,230.5 L 57.2,229.3 L 58.3,228.8 L 59.4,229.0 L 60.5,230.0 L 61.6,231.6 L 62.7,233.7 L 63.8,236.0 L 64.9,238.3 L 66.0,240.4 L 67.0,242.1 L 68.1,243.1 L 69.2,243.5 L 70.3,243.1 L 71.4,242.1 L 72.5,240.4 L 73.6,238.3 L 74.7,236.0 L 75.8,233.7 L 76.8,231.6 L 77.9,229.9 L 79.0,228.9 L 80.1,228.5 L 81.2,228.9 L 82.3,229.9 L 83.4,231.6 L 84.5,233.7 L 85.6,236.0 L 86.6,238.3 L 87.7,240.4 L 88.8,242.1 L 89.9,243.1 L 91.0,243.5 L 92.1,243.1 L 93.2,242.1 L 94.3,240.4 L 95.4,238.3 L 96.4,236.0 L 97.5,233.7 L 98.6,231.6 L 99.7,229.9 L 100.8,228.9 L 101.9,228.5 L 103.0,228.9 L 104.1,229.9 L 105.2,231.6 L 106.2,233.7 L 107.3,236.0 L 108.4,238.3 L 109.5,240.4 L 110.6,242.1 L 111.7,243.1 L 112.8,243.5 L 113.9,243.1 L 115.0,242.1 L 116.0,240.4 L 117.1,238.3 L 118.2,236.0 L 119.3,233.7 L 120.4,231.6 L 121.5,230.0 L 122.6,229.0 L 123.7,228.8 L 124.8,229.3 L 125.8,230.5 L 126.9,232.2 L 128.0,234.1 L 129.1,236.0 L 130.2,237.6 L 131.3,238.8 L 132.4,239.5 L 133.5,239.6 L 134.6,239.2 L 135.6,238.4 L 136.7,237.6 L 137.8,236.8 L 138.9,236.2 L 140.0,236.0" fill="none" stroke="#b87d00" stroke-width="2.5"/>
+    <text x="90" y="210" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" font-weight="700" fill="#b87d00">hν<tspan dy="4" font-size="14" font-style="normal">in</tspan></text>
+
+    <g>
+      <rect x="145" y="198" width="14" height="76" rx="4" fill="url(#mirrorGrad)" stroke="#062c5a" stroke-width="1.6"/>
+      <line x1="152" y1="204" x2="152" y2="268" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <text x="152" y="186" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#083b78">Focus Optics</text>
+    </g>
+
+    <polygon points="286,236 450,116 546,116" fill="#6aa8e8" fill-opacity="0.22"/>
+    <line x1="286" y1="236" x2="456" y2="117" stroke="#0b4fa0" stroke-opacity="0.65" stroke-width="1.8"/>
+    <line x1="286" y1="236" x2="498" y2="119" stroke="#0b4fa0" stroke-width="2.4"/>
+    <line x1="286" y1="236" x2="540" y2="117" stroke="#0b4fa0" stroke-opacity="0.65" stroke-width="1.8"/>
+    <text x="368" y="152" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" font-weight="700" fill="#0b4fa0">hν<tspan dy="4" font-size="14" font-style="normal">out</tspan></text>
+
+    <line x1="286" y1="236" x2="394" y2="236" stroke="#556880" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M 360,236 A 74,74 0 0,0 347,194" fill="none" stroke="#062c5a" stroke-width="2"/>
+    <text x="370" y="220" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="19" font-weight="700" fill="#062c5a">2<tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic">θ</tspan></text>
+
+    <polygon points="460,118 536,118 714,175" fill="#0b4fa0" fill-opacity="0.16"/>
+    <line x1="498" y1="119" x2="714" y2="175" stroke="#0b4fa0" stroke-width="2.6"/>
+    <polygon points="464,118 532,118 707,219" fill="#6aa8e8" fill-opacity="0.18"/>
+    <line x1="498" y1="119" x2="707" y2="219" stroke="#2c74c7" stroke-width="2.4"/>
+    <polygon points="468,118 528,118 699,264" fill="#e7a614" fill-opacity="0.20"/>
+    <line x1="498" y1="119" x2="699" y2="264" stroke="#b87d00" stroke-width="2.6"/>
+
+    <g>
+      <path d="M 434,104 Q 498,126 562,104 L 562,118 Q 498,140 434,118 Z" fill="url(#mirrorGrad)" stroke="#062c5a" stroke-width="1.8"/>
+      <line x1="442.0" y1="102.0" x2="442.0" y2="109.0" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="449.0" y1="104.3" x2="449.0" y2="111.3" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="456.0" y1="106.4" x2="456.0" y2="113.4" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="463.0" y1="108.1" x2="463.0" y2="115.1" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="470.0" y1="109.5" x2="470.0" y2="116.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="477.0" y1="110.6" x2="477.0" y2="117.6" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="484.0" y1="111.4" x2="484.0" y2="118.4" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="491.0" y1="111.8" x2="491.0" y2="118.8" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="498.0" y1="112.0" x2="498.0" y2="119.0" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="505.0" y1="111.8" x2="505.0" y2="118.8" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="512.0" y1="111.4" x2="512.0" y2="118.4" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="519.0" y1="110.6" x2="519.0" y2="117.6" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="526.0" y1="109.5" x2="526.0" y2="116.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="533.0" y1="108.1" x2="533.0" y2="115.1" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="540.0" y1="106.4" x2="540.0" y2="113.4" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="547.0" y1="104.3" x2="547.0" y2="111.3" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/><line x1="554.0" y1="102.0" x2="554.0" y2="109.0" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.4"/>
+      <text x="498" y="88" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#062c5a">VLS Grating</text>
+    </g>
+
+    <g>
+      <line x1="724" y1="146" x2="696" y2="294" stroke="#062c5a" stroke-width="11" stroke-linecap="round"/>
+      <line x1="721" y1="148" x2="693" y2="292" stroke="#4e8fd6" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="714" cy="175" r="5" fill="#ffffff" stroke="#0b4fa0" stroke-width="2.2"/>
+      <circle cx="707" cy="219" r="4.5" fill="#d9ecff" stroke="#2c74c7" stroke-width="2"/>
+      <circle cx="699" cy="264" r="5" fill="#fff5d6" stroke="#b87d00" stroke-width="2.2"/>
+      <text x="702" y="336" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="19" font-weight="700" fill="#062c5a">2D Detector</text>
+    </g>
+
+    <circle cx="286" cy="236" r="15" fill="url(#focalGlow)"/>
+    <circle cx="286" cy="236" r="4.2" fill="#ffffff" stroke="#b87d00" stroke-width="1.8"/>
+    <text x="286" y="336" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="19" font-weight="700" fill="#062c5a">Sample (μm/nm Scan)</text>
+
+    <!-- Lower panel: Ultrahigh-resolution RIXS spectrum -->
+    <rect x="28" y="376" width="744" height="198" rx="14" fill="#ffffff" stroke="#d5e1f0" stroke-width="1.6"/>
+    <polygon points="80.0,538.0 80.0,533.7 82.3,533.7 84.7,533.7 87.0,533.7 89.4,533.7 91.7,533.7 94.1,533.7 96.4,533.7 98.8,533.7 101.1,533.7 103.4,533.6 105.8,533.6 108.1,533.6 110.5,533.6 112.8,533.6 115.2,533.6 117.5,533.5 119.8,533.4 122.2,533.0 124.5,532.4 126.9,531.0 129.2,528.4 131.6,523.9 133.9,516.8 136.3,506.3 138.6,492.2 140.9,475.1 143.3,456.6 145.6,439.2 148.0,425.7 150.3,418.7 152.7,419.6 155.0,428.2 157.4,442.8 159.7,460.7 162.0,479.0 164.4,495.5 166.7,508.7 169.1,518.3 171.4,524.8 173.8,528.7 176.1,530.9 178.5,532.0 180.8,532.5 183.1,532.8 185.5,532.8 187.8,532.8 190.2,532.8 192.5,532.8 194.9,532.7 197.2,532.7 199.5,532.6 201.9,532.6 204.2,532.5 206.6,532.4 208.9,532.4 211.3,532.3 213.6,532.2 216.0,532.1 218.3,532.1 220.6,532.0 223.0,531.9 225.3,531.8 227.7,531.7 230.0,531.6 232.4,531.4 234.7,531.3 237.1,531.2 239.4,531.0 241.7,530.8 244.1,530.6 246.4,530.4 248.8,530.2 251.1,530.0 253.5,529.7 255.8,529.4 258.2,529.1 260.5,528.7 262.8,528.3 265.2,527.8 267.5,527.3 269.9,526.7 272.2,526.1 274.6,525.3 276.9,524.5 279.2,523.5 281.6,522.3 283.9,521.0 286.3,519.5 288.6,517.7 291.0,515.6 293.3,513.2 295.7,510.5 298.0,507.4 300.3,503.9 302.7,500.3 305.0,496.7 307.4,493.4 309.7,490.9 312.1,489.5 314.4,489.6 316.8,491.0 319.1,493.5 321.4,496.7 323.8,500.3 326.1,503.8 328.5,507.1 330.8,510.0 333.2,512.6 335.5,514.9 337.8,516.8 340.2,518.4 342.5,519.8 344.9,521.0 347.2,522.0 349.6,522.8 351.9,523.5 354.3,524.1 356.6,524.6 358.9,525.0 361.3,525.3 363.6,525.5 366.0,525.7 368.3,525.8 370.7,525.9 373.0,525.9 375.4,525.8 377.7,525.7 380.0,525.6 382.4,525.3 384.7,525.1 387.1,524.7 389.4,524.3 391.8,523.8 394.1,523.2 396.5,522.5 398.8,521.8 401.1,520.9 403.5,519.9 405.8,518.9 408.2,517.7 410.5,516.6 412.9,515.4 415.2,514.4 417.5,513.4 419.9,512.8 422.2,512.4 424.6,512.4 426.9,512.8 429.3,513.4 431.6,514.3 434.0,515.3 436.3,516.4 438.6,517.5 441.0,518.6 443.3,519.6 445.7,520.5 448.0,521.3 450.4,522.0 452.7,522.6 455.1,523.1 457.4,523.5 459.7,523.9 462.1,524.2 464.4,524.5 466.8,524.6 469.1,524.8 471.5,524.9 473.8,524.9 476.2,525.0 478.5,524.9 480.8,524.9 483.2,524.8 485.5,524.7 487.9,524.5 490.2,524.4 492.6,524.1 494.9,523.9 497.2,523.6 499.6,523.3 501.9,523.0 504.3,522.6 506.6,522.2 509.0,521.7 511.3,521.2 513.7,520.6 516.0,520.0 518.3,519.4 520.7,518.6 523.0,517.9 525.4,517.0 527.7,516.1 530.1,515.1 532.4,514.0 534.8,512.9 537.1,511.6 539.4,510.2 541.8,508.7 544.1,507.1 546.5,505.4 548.8,503.5 551.2,501.6 553.5,499.5 555.8,497.2 558.2,494.9 560.5,492.5 562.9,490.0 565.2,487.5 567.6,485.1 569.9,482.7 572.3,480.4 574.6,478.4 576.9,476.7 579.3,475.3 581.6,474.4 584.0,473.9 586.3,473.9 588.7,474.4 591.0,475.4 593.4,476.9 595.7,478.6 598.0,480.7 600.4,483.0 602.7,485.4 605.1,487.9 607.4,490.5 609.8,493.0 612.1,495.4 614.5,497.8 616.8,500.0 619.1,502.1 621.5,504.1 623.8,506.0 626.2,507.8 628.5,509.4 630.9,510.9 633.2,512.3 635.5,513.6 637.9,514.8 640.2,516.0 642.6,517.0 644.9,518.0 647.3,518.9 649.6,519.7 652.0,520.5 654.3,521.2 656.6,521.8 659.0,522.5 661.3,523.0 663.7,523.6 666.0,524.1 668.4,524.6 670.7,525.0 673.1,525.4 675.4,525.8 677.7,526.2 680.1,526.5 682.4,526.8 684.8,527.1 687.1,527.4 689.5,527.7 691.8,528.0 694.2,528.2 696.5,528.4 698.8,528.6 701.2,528.8 703.5,529.0 705.9,529.2 708.2,529.4 710.6,529.6 712.9,529.7 715.2,529.9 717.6,530.0 719.9,530.2 722.3,530.3 724.6,530.4 727.0,530.5 729.3,530.6 731.7,530.8 734.0,530.9 734.0,538.0" fill="url(#specFill)"/>
+    <polyline points="80.0,533.7 82.3,533.7 84.7,533.7 87.0,533.7 89.4,533.7 91.7,533.7 94.1,533.7 96.4,533.7 98.8,533.7 101.1,533.7 103.4,533.6 105.8,533.6 108.1,533.6 110.5,533.6 112.8,533.6 115.2,533.6 117.5,533.5 119.8,533.4 122.2,533.0 124.5,532.4 126.9,531.0 129.2,528.4 131.6,523.9 133.9,516.8 136.3,506.3 138.6,492.2 140.9,475.1 143.3,456.6 145.6,439.2 148.0,425.7 150.3,418.7 152.7,419.6 155.0,428.2 157.4,442.8 159.7,460.7 162.0,479.0 164.4,495.5 166.7,508.7 169.1,518.3 171.4,524.8 173.8,528.7 176.1,530.9 178.5,532.0 180.8,532.5 183.1,532.8 185.5,532.8 187.8,532.8 190.2,532.8 192.5,532.8 194.9,532.7 197.2,532.7 199.5,532.6 201.9,532.6 204.2,532.5 206.6,532.4 208.9,532.4 211.3,532.3 213.6,532.2 216.0,532.1 218.3,532.1 220.6,532.0 223.0,531.9 225.3,531.8 227.7,531.7 230.0,531.6 232.4,531.4 234.7,531.3 237.1,531.2 239.4,531.0 241.7,530.8 244.1,530.6 246.4,530.4 248.8,530.2 251.1,530.0 253.5,529.7 255.8,529.4 258.2,529.1 260.5,528.7 262.8,528.3 265.2,527.8 267.5,527.3 269.9,526.7 272.2,526.1 274.6,525.3 276.9,524.5 279.2,523.5 281.6,522.3 283.9,521.0 286.3,519.5 288.6,517.7 291.0,515.6 293.3,513.2 295.7,510.5 298.0,507.4 300.3,503.9 302.7,500.3 305.0,496.7 307.4,493.4 309.7,490.9 312.1,489.5 314.4,489.6 316.8,491.0 319.1,493.5 321.4,496.7 323.8,500.3 326.1,503.8 328.5,507.1 330.8,510.0 333.2,512.6 335.5,514.9 337.8,516.8 340.2,518.4 342.5,519.8 344.9,521.0 347.2,522.0 349.6,522.8 351.9,523.5 354.3,524.1 356.6,524.6 358.9,525.0 361.3,525.3 363.6,525.5 366.0,525.7 368.3,525.8 370.7,525.9 373.0,525.9 375.4,525.8 377.7,525.7 380.0,525.6 382.4,525.3 384.7,525.1 387.1,524.7 389.4,524.3 391.8,523.8 394.1,523.2 396.5,522.5 398.8,521.8 401.1,520.9 403.5,519.9 405.8,518.9 408.2,517.7 410.5,516.6 412.9,515.4 415.2,514.4 417.5,513.4 419.9,512.8 422.2,512.4 424.6,512.4 426.9,512.8 429.3,513.4 431.6,514.3 434.0,515.3 436.3,516.4 438.6,517.5 441.0,518.6 443.3,519.6 445.7,520.5 448.0,521.3 450.4,522.0 452.7,522.6 455.1,523.1 457.4,523.5 459.7,523.9 462.1,524.2 464.4,524.5 466.8,524.6 469.1,524.8 471.5,524.9 473.8,524.9 476.2,525.0 478.5,524.9 480.8,524.9 483.2,524.8 485.5,524.7 487.9,524.5 490.2,524.4 492.6,524.1 494.9,523.9 497.2,523.6 499.6,523.3 501.9,523.0 504.3,522.6 506.6,522.2 509.0,521.7 511.3,521.2 513.7,520.6 516.0,520.0 518.3,519.4 520.7,518.6 523.0,517.9 525.4,517.0 527.7,516.1 530.1,515.1 532.4,514.0 534.8,512.9 537.1,511.6 539.4,510.2 541.8,508.7 544.1,507.1 546.5,505.4 548.8,503.5 551.2,501.6 553.5,499.5 555.8,497.2 558.2,494.9 560.5,492.5 562.9,490.0 565.2,487.5 567.6,485.1 569.9,482.7 572.3,480.4 574.6,478.4 576.9,476.7 579.3,475.3 581.6,474.4 584.0,473.9 586.3,473.9 588.7,474.4 591.0,475.4 593.4,476.9 595.7,478.6 598.0,480.7 600.4,483.0 602.7,485.4 605.1,487.9 607.4,490.5 609.8,493.0 612.1,495.4 614.5,497.8 616.8,500.0 619.1,502.1 621.5,504.1 623.8,506.0 626.2,507.8 628.5,509.4 630.9,510.9 633.2,512.3 635.5,513.6 637.9,514.8 640.2,516.0 642.6,517.0 644.9,518.0 647.3,518.9 649.6,519.7 652.0,520.5 654.3,521.2 656.6,521.8 659.0,522.5 661.3,523.0 663.7,523.6 666.0,524.1 668.4,524.6 670.7,525.0 673.1,525.4 675.4,525.8 677.7,526.2 680.1,526.5 682.4,526.8 684.8,527.1 687.1,527.4 689.5,527.7 691.8,528.0 694.2,528.2 696.5,528.4 698.8,528.6 701.2,528.8 703.5,529.0 705.9,529.2 708.2,529.4 710.6,529.6 712.9,529.7 715.2,529.9 717.6,530.0 719.9,530.2 722.3,530.3 724.6,530.4 727.0,530.5 729.3,530.6 731.7,530.8 734.0,530.9" fill="none" stroke="#0b4fa0" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="80" y1="538" x2="734" y2="538" stroke="#062c5a" stroke-width="2.2"/>
+    <line x1="151.2" y1="538" x2="151.2" y2="545" stroke="#062c5a" stroke-width="2"/>
+    <text x="151.2" y="564" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="19" font-weight="700" fill="#1f324a">0</text>
+    <text x="467.0" y="564" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="20" font-weight="700" fill="#062c5a">Energy Loss Δ<tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic">E</tspan> (meV)</text>
+
+    <line x1="117.2" y1="475.6" x2="139.2" y2="475.6" stroke="#b87d00" stroke-width="2.2" marker-end="url(#arrGold2)"/>
+    <line x1="185.2" y1="475.6" x2="163.2" y2="475.6" stroke="#b87d00" stroke-width="2.2" marker-end="url(#arrGold2)"/>
+    <line x1="173.2" y1="473.6" x2="199.2" y2="424" stroke="#e7a614" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <rect x="193.2" y="394" width="138" height="32" rx="6" fill="#fff5d6" stroke="#e7a614" stroke-width="1.5"/>
+    <text x="262.2" y="417" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="19" font-weight="800" fill="#062c5a">ΔE ≈ 15 meV</text>
+
+    <circle cx="313.1" cy="489.4" r="4.2" fill="#6aa8e8" stroke="#062c5a" stroke-width="1.4"/>
+    <text x="315.1" y="475.4" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="19" font-weight="700" fill="#2c74c7">Phonon</text>
+
+    <circle cx="585.1" cy="473.8" r="4.5" fill="#e7a614" stroke="#062c5a" stroke-width="1.4"/>
+    <text x="585.1" y="457.8" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="19" font-weight="700" fill="#b87d00">Magnetic / Low-E</text>
+    
+  <rect x="0.75" y="0.75" width="798.5" height="598.5" fill="none" stroke="#d5e1f0" stroke-width="1.5"/>
+</svg>

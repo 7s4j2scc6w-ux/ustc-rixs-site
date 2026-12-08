@@ -112,6 +112,28 @@
     vid.addEventListener('error',failed);
   }
 
+  /* ---------- Research figures: click-to-zoom lightbox ---------- */
+  var zoomBtns=document.querySelectorAll('[data-zoom]');
+  if(zoomBtns.length){
+    var box=document.createElement('div');
+    box.className='figbox';box.hidden=true;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+    box.innerHTML='<div class="figbox-in"><button type="button" class="figbox-x" aria-label="Close">&times;</button><img src="" alt=""><div class="figbox-cap"></div></div>';
+    document.body.appendChild(box);
+    var boxImg=box.querySelector('img'), boxCap=box.querySelector('.figbox-cap'), boxClose=box.querySelector('.figbox-x'), lastFocus=null;
+    function closeBox(){box.hidden=true;if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+    box.addEventListener('click',function(e){if(e.target===box)closeBox();});
+    boxClose.addEventListener('click',closeBox);
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!box.hidden)closeBox();});
+    zoomBtns.forEach(function(btn){
+      btn.addEventListener('click',function(){
+        lastFocus=btn;
+        boxImg.src=btn.getAttribute('data-zoom');
+        var cap=btn.getAttribute('data-cap-'+lang)||btn.getAttribute('data-cap-zh')||'';
+        boxImg.alt=cap; boxCap.textContent=cap; box.hidden=false; boxClose.focus();
+      });
+    });
+  }
+
   /* ---------- Footer year ---------- */
   document.querySelectorAll('.yr').forEach(function(n){n.textContent=new Date().getFullYear();});
 

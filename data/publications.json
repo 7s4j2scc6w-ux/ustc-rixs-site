@@ -1,0 +1,4317 @@
+[
+  {
+    "doi": "10.1093/nsr/nwag518",
+    "title": "3 d z2 orbital delocalization and magnetic collapse in superconducting (La,Pr)3Ni2O7-δ films",
+    "raw_title": "3\n                    <i>d</i>\n                    z2 orbital delocalization and magnetic collapse in superconducting (La,Pr)3Ni2O7-δ films",
+    "authors": [
+      "Xiaoyang Chen",
+      "Wenliang Zhang",
+      "Fei Peng",
+      "Ting Cui",
+      "Guangdi Zhou",
+      "Zezhong Li",
+      "Jaewon Choi",
+      "Lizhi Xu",
+      "Yiu-Fung Chiu",
+      "Stefano Agrestini",
+      "Sahil Tippireddy",
+      "Haoliang Huang",
+      "Heng Wang",
+      "Xianfeng Wu",
+      "Peng Li",
+      "Jin-Feng Jia",
+      "Mirian Garcia-Fernandez",
+      "Yi Lu",
+      "Er-Jia Guo",
+      "Qi-Kun Xue",
+      "Zhuoyu Chen",
+      "Donglai Feng",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou",
+      "zhang"
+    ],
+    "year": 2026,
+    "date": "2026-10-05",
+    "online_date": "2026-08-25",
+    "journal": "National Science Review",
+    "volume": "13",
+    "pages": "nwag518",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1093/nsr/nwag518",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.15302/frontphys.2027.015203",
+    "title": "Quantifying the contributions of Zhang−Rice singlets in the Cu L 3 -edge RIXS spectra of doped Bi 2 Sr 2 CaCu 2 O8+δ with a square-pyramid cluster model",
+    "raw_title": "Quantifying the contributions of Zhang−Rice singlets in the Cu\n                    <i>L</i>\n                    <sub>3</sub>\n                    -edge RIXS spectra of doped Bi\n                    <sub>2</sub>\n                    Sr\n                    <sub>2</sub>\n                    CaCu\n                    <sub>2</sub>\n                    O8+δ with a square-pyramid cluster model",
+    "authors": [
+      "Meiyu He",
+      "Wenliang Zhang",
+      "Yi Tseng",
+      "Teguh Citra Asmara",
+      "Eugenio Paris",
+      "Vladimir N. Strocov",
+      "Wei Wu",
+      "Enrico Giannini",
+      "Trinanjan Datta",
+      "Thorsten Schmitt",
+      "Dao-Xin Yao"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2026,
+    "date": "2026-07-03",
+    "online_date": "2026-07-03",
+    "journal": "Frontiers of Physics",
+    "volume": "22",
+    "pages": "015203",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.15302/frontphys.2027.015203",
+      "https://openalex.org/W7167239035",
+      "sources/crossref-extra-09.json"
+    ],
+    "online_first": true,
+    "issue_year": 2027
+  },
+  {
+    "doi": "10.1126/science.adp4440",
+    "title": "Superconducting phase diagram of multilayer square-planar nickelates",
+    "raw_title": "Superconducting phase diagram of multilayer square-planar nickelates",
+    "authors": [
+      "Grace A. Pan",
+      "Dan Ferenc Segedin",
+      "Sophia F. R. TenHuisen",
+      "Lopa Bhatt",
+      "Harrison LaBollita",
+      "Abigail Y. Jiang",
+      "Qi Song",
+      "Ari B. Turkiewicz",
+      "Denitsa R. Baykusheva",
+      "Abhishek Nag",
+      "Stefano Agrestini",
+      "Ke-Jin Zhou",
+      "Jonathan Pelliciari",
+      "Valentina Bisogni",
+      "Hua Zhou",
+      "Mark P. M. Dean",
+      "Hanjong Paik",
+      "David A. Muller",
+      "Lena F. Kourkoutis",
+      "Charles M. Brooks",
+      "Matteo Mitrano",
+      "Antia S. Botana",
+      "Berit H. Goodge",
+      "Julia A. Mundy"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-06-25",
+    "online_date": "",
+    "journal": "Science",
+    "volume": "392",
+    "pages": "1390-1395",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1126/science.adp4440",
+      "https://openalex.org/W7165908123",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/8tfr-lgcw",
+    "title": "Low-energy excitations in A -site ordered SmBaMn 2 O 6",
+    "raw_title": "Low-energy excitations in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mi>A</mml:mi>\n                    </mml:math>\n                    -site ordered\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi>SmBaMn</mml:mi>\n                          <mml:mn>2</mml:mn>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi mathvariant=\"normal\">O</mml:mi>\n                          <mml:mn>6</mml:mn>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>",
+    "authors": [
+      "Mirian Garcia Fernandez",
+      "Abhishek Nag",
+      "Stefano Agrestini",
+      "Sahil Tippireddy",
+      "Dirk Backes",
+      "Xiaoyang Chen",
+      "Urs Staub",
+      "Taka-Hisa Arima",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-06-15",
+    "online_date": "2026-06-15",
+    "journal": "Physical Review B",
+    "volume": "113",
+    "pages": "235128",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/8tfr-lgcw",
+      "https://openalex.org/W4414920560",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-026-74386-1",
+    "title": "Light-triggered oxygen redox activity at the edge of cobalt oxyhydroxide for superior water oxidation",
+    "raw_title": "Light-triggered oxygen redox activity at the edge of cobalt oxyhydroxide for superior water oxidation",
+    "authors": [
+      "Xin Zhang",
+      "Qiyun Wang",
+      "Qi Zhang",
+      "Haoyin Zhong",
+      "Chao Wu",
+      "Baorui Jia",
+      "Junchen Yu",
+      "Ke-Jin Zhou",
+      "Yuanjie Li",
+      "Yong-Wei Zhang",
+      "Zhi Gen Yu",
+      "Shibo Xi",
+      "Xiaopeng Wang",
+      "Junmin Xue"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-06-11",
+    "online_date": "2026-06-11",
+    "journal": "Nature Communications",
+    "volume": "17",
+    "pages": "7417",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-026-74386-1",
+      "sources/crossref-light-triggered.json"
+    ]
+  },
+  {
+    "doi": "10.1103/4tm5-f5mj",
+    "title": "Probing d -wave superconducting gap of the high- T c cuprate Bi 2 Sr 2 Ca 2 Cu 3 O 10 + δ by resonant inelastic x-ray scattering",
+    "raw_title": "Probing\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mi>d</mml:mi>\n                    </mml:math>\n                    -wave superconducting gap of the high-\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:msub>\n                        <mml:mi>T</mml:mi>\n                        <mml:mi>c</mml:mi>\n                      </mml:msub>\n                    </mml:math>\n                    cuprate\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi>Bi</mml:mi>\n                          <mml:mn>2</mml:mn>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>Sr</mml:mi>\n                          <mml:mn>2</mml:mn>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>Ca</mml:mi>\n                          <mml:mn>2</mml:mn>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>Cu</mml:mi>\n                          <mml:mn>3</mml:mn>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi mathvariant=\"normal\">O</mml:mi>\n                          <mml:mrow>\n                            <mml:mn>10</mml:mn>\n                            <mml:mo>+</mml:mo>\n                            <mml:mi>δ</mml:mi>\n                          </mml:mrow>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>\n                    by resonant inelastic x-ray scattering",
+    "authors": [
+      "Kunhao Li",
+      "Qizhi Li",
+      "Changwei Zou",
+      "Jaewon Choi",
+      "Chaohui Yin",
+      "Mirian Garcia-Fernandez",
+      "Stefano Agrestini",
+      "Shilong Zhang",
+      "Chengtian Lin",
+      "Xingjiang Zhou",
+      "Ke-Jin Zhou",
+      "Yi Lu",
+      "Yingying Peng"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-06-08",
+    "online_date": "2026-06-08",
+    "journal": "Physical Review B",
+    "volume": "113",
+    "pages": "224510",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/4tm5-f5mj",
+      "https://openalex.org/W7161264585",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-026-73083-3",
+    "title": "Persistent paramagnons in high-temperature infinite-layer nickelate superconductors",
+    "raw_title": "Persistent paramagnons in high-temperature infinite-layer nickelate superconductors",
+    "authors": [
+      "Yujie Yan",
+      "Ying Chan",
+      "Xunyang Hong",
+      "S. Lin Er Chow",
+      "Zhaoyang Luo",
+      "Yuehong Li",
+      "Tianren Wang",
+      "Yuetong Wu",
+      "Izabela Biało",
+      "Nurul Fitriyah",
+      "Saurav Prakash",
+      "Xing Gao",
+      "King Yau Yip",
+      "Qiang Gao",
+      "Xiaolin Ren",
+      "Jaewon Choi",
+      "Ganesha Channagowdra",
+      "Jun Okamoto",
+      "Xingjiang Zhou",
+      "Zhihai Zhu",
+      "Liang Si",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Hsiao-Yu Huang",
+      "Di-Jing Huang",
+      "Johan Chang",
+      "A. Ariando",
+      "Qisi Wang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-05-20",
+    "online_date": "2026-05-20",
+    "journal": "Nature Communications",
+    "volume": "17",
+    "pages": "6645",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-026-73083-3",
+      "https://openalex.org/W4415234012",
+      "sources/crossref-extra-10.json"
+    ]
+  },
+  {
+    "doi": "10.1103/6hcs-2y4y",
+    "title": "Doping evolution of the charge density wave and charge density fluctuations in La 2 − x Sr x CuO 4",
+    "raw_title": "Doping evolution of the charge density wave and charge density fluctuations in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi>La</mml:mi>\n                          <mml:mrow>\n                            <mml:mn>2</mml:mn>\n                            <mml:mo>−</mml:mo>\n                            <mml:mi>x</mml:mi>\n                          </mml:mrow>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>Sr</mml:mi>\n                          <mml:mi>x</mml:mi>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>CuO</mml:mi>\n                          <mml:mn>4</mml:mn>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>",
+    "authors": [
+      "Charles C. Tam",
+      "Mengze Zhu",
+      "Maud C. Barthélemy",
+      "Lauren J. Cane",
+      "Oliver J. Lipscombe",
+      "Stefano Agrestini",
+      "Jaewon Choi",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Stephen M. Hayden"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-05-13",
+    "online_date": "2026-05-13",
+    "journal": "Physical Review B",
+    "volume": "113",
+    "pages": "174506",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/6hcs-2y4y",
+      "https://openalex.org/W4416866053",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s43246-026-01175-0",
+    "title": "Impact of electron correlations on infinite-layer cuprates and nickelates",
+    "raw_title": "Impact of electron correlations on infinite-layer cuprates and nickelates",
+    "authors": [
+      "Xunyang Hong",
+      "Yuetong Wu",
+      "Izabela Biało",
+      "Ying Chan",
+      "Sze Tung Li",
+      "Leonardo Martinelli",
+      "Orion Gerguri",
+      "Annabella Drewanowski",
+      "Qiang Gao",
+      "Xiaolin Ren",
+      "Xingjiang Zhou",
+      "Zhihai Zhu",
+      "Alice Galdi",
+      "Darrell G. Schlom",
+      "Kyle M. Shen",
+      "Jaewon Choi",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Nicholas B. Brookes",
+      "Henrik M. Rønnow",
+      "Qisi Wang",
+      "Johan Chang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-05-07",
+    "online_date": "2026-05-07",
+    "journal": "Communications Materials",
+    "volume": "7",
+    "pages": "182",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s43246-026-01175-0",
+      "https://openalex.org/W4416223661",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41377-025-02172-7",
+    "title": "TRIXS: a multilayer grating solution towards highly efficient resonant inelastic tender X-ray scattering",
+    "raw_title": "TRIXS: a multilayer grating solution towards highly efficient resonant inelastic tender X-ray scattering",
+    "authors": [
+      "Ke-Jin Zhou",
+      "Qiushi Huang",
+      "Mirian Garcia-Fernandez",
+      "Yeqi Zhuang",
+      "Stefano Agrestini",
+      "Shengyou Wen",
+      "Thomas Rice",
+      "Sahil Tippireddy",
+      "Jaewon Choi",
+      "Andrew Walters",
+      "Igor V. Kozhevnikov",
+      "Zhe Zhang",
+      "Runze Qi",
+      "Zhong Zhang",
+      "Hongchang Wang",
+      "Zhanshan Wang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-01-21",
+    "online_date": "2026-01-21",
+    "journal": "Light: Science & Applications",
+    "volume": "15",
+    "pages": "76",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41377-025-02172-7",
+      "sources/crossref-trixs.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-025-68068-7",
+    "title": "Unconventional polaronic ground state in superconducting LiTi2O4",
+    "raw_title": "Unconventional polaronic ground state in superconducting LiTi2O4",
+    "authors": [
+      "Zubia Hasan",
+      "Grace A. Pan",
+      "Harrison LaBollita",
+      "Austin Kaczmarek",
+      "Suk Hyun Sung",
+      "Shekhar Sharma",
+      "Purnima P. Balakrishnan",
+      "Edward Mercer",
+      "Vivek Bhartiya",
+      "Alpha T. N’Diaye",
+      "Zaher Salman",
+      "Thomas Prokscha",
+      "Andreas Suter",
+      "Alexander J. Grutter",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Jonathan Pelliciari",
+      "Valentina Bisogni",
+      "Ismail El Baggari",
+      "Darrell G. Schlom",
+      "Matthew R. Barone",
+      "Charles M. Brooks",
+      "Katja C. Nowack",
+      "Antia S. Botana",
+      "Brendan D. Faeth",
+      "Alberto de la Torre",
+      "Julia A. Mundy"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026-01-06",
+    "online_date": "2026-01-06",
+    "journal": "Nature Communications",
+    "volume": "17",
+    "pages": "1303",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-025-68068-7",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1039/d5ta07689g",
+    "title": "Phonon RIXS signatures reveal polaron formation in oxygen redox Li- and Na-ion battery cathodes",
+    "raw_title": "Phonon RIXS signatures reveal polaron formation in oxygen redox Li- and Na-ion battery cathodes",
+    "authors": [
+      "Moritz Hirsbrunner",
+      "Pontus Törnblom",
+      "Sahil Tippireddy",
+      "Ke-Jin Zhou",
+      "Mirian Garcia-Fernandez",
+      "Robert A. House",
+      "Håkan Rensmo",
+      "Laurent C. Duda"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2026,
+    "date": "2026",
+    "online_date": "2026",
+    "journal": "Journal of Materials Chemistry A",
+    "volume": "14",
+    "pages": "6003-6011",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1039/d5ta07689g",
+      "https://openalex.org/W7117572560",
+      "sources/crossref-extra-08.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-025-66911-5",
+    "title": "Chiral phonons in polar LiNbO3",
+    "raw_title": "Chiral phonons in polar LiNbO3",
+    "authors": [
+      "Hiroki Ueda",
+      "Abhishek Nag",
+      "Carl P. Romao",
+      "Mirian García-Fernández",
+      "Ke-Jin Zhou",
+      "Urs Staub"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-12-05",
+    "online_date": "2025-12-05",
+    "journal": "Nature Communications",
+    "volume": "17",
+    "pages": "212",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-025-66911-5",
+      "https://openalex.org/W4417029472",
+      "sources/zhou-crossref-matched.json"
+    ]
+  },
+  {
+    "doi": "10.1103/512v-n5f9",
+    "title": "Circular Dichroism in Resonant Inelastic X-Ray Scattering: Probing Altermagnetic Domains in MnTe",
+    "raw_title": "Circular Dichroism in Resonant Inelastic X-Ray Scattering: Probing Altermagnetic Domains in MnTe",
+    "authors": [
+      "D. Takegami",
+      "T. Aoyama",
+      "T. Okauchi",
+      "T. Yamaguchi",
+      "S. Tippireddy",
+      "S. Agrestini",
+      "M. García-Fernández",
+      "T. Mizokawa",
+      "K. Ohgushi",
+      "Ke-Jin Zhou",
+      "J. Chaloupka",
+      "J. Kuneš",
+      "A. Hariki",
+      "H. Suzuki"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-11-06",
+    "online_date": "2025-11-06",
+    "journal": "Physical Review Letters",
+    "volume": "135",
+    "pages": "196502",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/512v-n5f9",
+      "https://openalex.org/W4415964506",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/96fl-5zlh",
+    "title": "Coexistence of Insulatorlike Paramagnon and Metallic Spin-Orbit Exciton Modes in SrIrO 3",
+    "raw_title": "Coexistence of Insulatorlike Paramagnon and Metallic Spin-Orbit Exciton Modes in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mrow>\n                            <mml:mi>SrIrO</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mn>3</mml:mn>\n                          </mml:mrow>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>",
+    "authors": [
+      "E. Paris",
+      "Wenliang Zhang",
+      "Y. Tseng",
+      "A. Efimenko",
+      "C. Sahle",
+      "V. N. Strocov",
+      "E. Skoropata",
+      "K. Rolfs",
+      "T. Shang",
+      "J. Lyu",
+      "E. Pomjakushina",
+      "M. Medarde",
+      "H. M. Rønnow",
+      "B. Normand",
+      "M. Radovic",
+      "T. Schmitt"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2025,
+    "date": "2025-10-31",
+    "online_date": "2025-10-31",
+    "journal": "Physical Review Letters",
+    "volume": "135",
+    "pages": "186506",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/96fl-5zlh",
+      "https://openalex.org/W4415757403",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-025-64322-0",
+    "title": "Systematic mapping of altermagnetic magnons by resonant inelastic X-ray circular dichroism",
+    "raw_title": "Systematic mapping of altermagnetic magnons by resonant inelastic X-ray circular dichroism",
+    "authors": [
+      "Nikolaos Biniskos",
+      "Manuel dos Santos Dias",
+      "Stefano Agrestini",
+      "David Sviták",
+      "Ke-Jin Zhou",
+      "Jiří Pospíšil",
+      "Petr Čermák"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-10-21",
+    "online_date": "2025-10-21",
+    "journal": "Nature Communications",
+    "volume": "16",
+    "pages": "9311",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-025-64322-0",
+      "https://openalex.org/W4415376874",
+      "sources/crossref-extra-11.json"
+    ]
+  },
+  {
+    "doi": "10.1103/vjtk-jsdg",
+    "title": "Persistent quantum vibronic dynamics in a 5 d 1 double perovskite oxide",
+    "raw_title": "Persistent quantum vibronic dynamics in a\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mrow>\n                        <mml:mn>5</mml:mn>\n                        <mml:msup>\n                          <mml:mi>d</mml:mi>\n                          <mml:mn>1</mml:mn>\n                        </mml:msup>\n                      </mml:mrow>\n                    </mml:math>\n                    double perovskite oxide",
+    "authors": [
+      "Naoya Iwahara",
+      "Jian-Rui Soh",
+      "Daigorou Hirai",
+      "Ivica Živković",
+      "Yuan Wei",
+      "Wenliang Zhang",
+      "Carlos Galdino",
+      "Tianlun Yu",
+      "Kenji Ishii",
+      "Federico Pisani",
+      "Oleg Malanyuk",
+      "Thorsten Schmitt",
+      "Henrik M. Rønnow"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2025,
+    "date": "2025-09-18",
+    "online_date": "2025-09-18",
+    "journal": "Physical Review B",
+    "volume": "112",
+    "pages": "104104",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/vjtk-jsdg",
+      "https://openalex.org/W4414327266",
+      "sources/zhang-crossref-matched.json"
+    ]
+  },
+  {
+    "doi": "10.1002/adma.202419878",
+    "title": "Influence of Ion Size on Structure and Redox Chemistry in Na‐Rich and Li‐Rich Disordered Rocksalt Battery Cathodes",
+    "raw_title": "Influence of Ion Size on Structure and Redox Chemistry in Na‐Rich and Li‐Rich Disordered Rocksalt Battery Cathodes",
+    "authors": [
+      "Nicole C. Mitchell",
+      "Oliver O. Thomas",
+      "Benjamin G. Meyer",
+      "Mirian Garcia‐Fernandez",
+      "Ke‐Jin Zhou",
+      "Patrick S. Grant",
+      "Peter G. Bruce",
+      "Richard Heap",
+      "Ruth Sayers",
+      "Robert A. House"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-08",
+    "online_date": "2025-05-30",
+    "journal": "Advanced Materials",
+    "volume": "37",
+    "pages": "2419878",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1002/adma.202419878",
+      "https://openalex.org/W4410901686",
+      "sources/crossref-extra-12.json"
+    ]
+  },
+  {
+    "doi": "10.1103/n834-dkyh",
+    "title": "Decoupling of static and dynamic charge correlations revealed by uniaxial strain in a cuprate superconductor",
+    "raw_title": "Decoupling of static and dynamic charge correlations revealed by uniaxial strain in a cuprate superconductor",
+    "authors": [
+      "L. Martinelli",
+      "I. Biało",
+      "X. Hong",
+      "J. Oppliger",
+      "C. Lin",
+      "T. Schaller",
+      "J. Küspert",
+      "M. H. Fischer",
+      "T. Kurosawa",
+      "N. Momono",
+      "M. Oda",
+      "D. V. Novikov",
+      "A. Khadiev",
+      "E. Weschke",
+      "J. Choi",
+      "S. Agrestini",
+      "M. Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Q. Wang",
+      "J. Chang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-07-28",
+    "online_date": "2025-07-28",
+    "journal": "Physical Review B",
+    "volume": "112",
+    "pages": "L041124",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/n834-dkyh",
+      "https://openalex.org/W4411628634",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41535-025-00777-0",
+    "title": "Spin-orbital excitations encoding the magnetic phase transition in the van der Waals antiferromagnet FePS3",
+    "raw_title": "Spin-orbital excitations encoding the magnetic phase transition in the van der Waals antiferromagnet FePS3",
+    "authors": [
+      "Yuan Wei",
+      "Yi Tseng",
+      "Hebatalla Elnaggar",
+      "Wenliang Zhang",
+      "Teguh Citra Asmara",
+      "Eugenio Paris",
+      "Gabriele Domaine",
+      "Vladimir N. Strocov",
+      "Luc Testa",
+      "Virgile Favre",
+      "Mario Di Luca",
+      "Mitali Banerjee",
+      "Andrew R. Wildes",
+      "Frank M. F. de Groot",
+      "Henrik M. Rønnow",
+      "Thorsten Schmitt"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2025,
+    "date": "2025-06-17",
+    "online_date": "2025-06-17",
+    "journal": "npj Quantum Materials",
+    "volume": "10",
+    "pages": "61",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41535-025-00777-0",
+      "https://openalex.org/W4411339615",
+      "sources/zhang-crossref-matched.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41535-025-00778-z",
+    "title": "Orbital inversion and emergent lattice dynamics in infinite layer CaCoO2",
+    "raw_title": "Orbital inversion and emergent lattice dynamics in infinite layer CaCoO2",
+    "authors": [
+      "Daniel Jost",
+      "Eder G. Lomeli",
+      "Woo Jin Kim",
+      "Emily M. Been",
+      "Matteo Rossi",
+      "Stefano Agrestini",
+      "Ke-Jin Zhou",
+      "Chunjing Jia",
+      "Brian Moritz",
+      "Zhi-Xun Shen",
+      "Harold Y. Hwang",
+      "Thomas P. Devereaux",
+      "Wei-Sheng Lee"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-06-16",
+    "online_date": "2025-06-16",
+    "journal": "npj Quantum Materials",
+    "volume": "10",
+    "pages": "60",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41535-025-00778-z",
+      "https://openalex.org/W4411353037",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevresearch.7.l022047",
+    "title": "Circular dichroism in resonant inelastic x-ray scattering from birefringence in CuO",
+    "raw_title": "Circular dichroism in resonant inelastic x-ray scattering from birefringence in CuO",
+    "authors": [
+      "Abhishek Nag",
+      "Gérard Sylvester Perren",
+      "Hiroki Ueda",
+      "A. T. Boothroyd",
+      "D. Prabhakaran",
+      "M. García-Fernández",
+      "S. Agrestini",
+      "Ke-Jin Zhou",
+      "Urs Staub"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-05-30",
+    "online_date": "2025-05-30",
+    "journal": "Physical Review Research",
+    "volume": "7",
+    "pages": "L022047",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevresearch.7.l022047",
+      "https://openalex.org/W4406885957",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s42005-025-02104-2",
+    "title": "Resolving the orbital character of low-energy excitations in Mott insulator with intermediate spin-orbit coupling",
+    "raw_title": "Resolving the orbital character of low-energy excitations in Mott insulator with intermediate spin-orbit coupling",
+    "authors": [
+      "Karin von Arx",
+      "Pascal Rothenbühler",
+      "Qisi Wang",
+      "Leonardo Martinelli",
+      "Jaewon Choi",
+      "Mirian Garcia-Fernandez",
+      "Stefano Agrestini",
+      "Ke-Jin Zhou",
+      "Antonio Vecchione",
+      "Rosalba Fittipaldi",
+      "Yasmine Sassa",
+      "Mario Cuoco",
+      "Filomena Forte",
+      "Johan Chang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-05-22",
+    "online_date": "2025-05-22",
+    "journal": "Communications Physics",
+    "volume": "8",
+    "pages": "210",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s42005-025-02104-2",
+      "https://openalex.org/W4410554973",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.111.165145",
+    "title": "Magnetic excitations in Nd n + 1 Ni n O 3 n + 1 Ruddlesden-Popper nickelates observed via resonant inelastic x-ray scattering",
+    "raw_title": "Magnetic excitations in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi>Nd</mml:mi>\n                          <mml:mrow>\n                            <mml:mi>n</mml:mi>\n                            <mml:mo>+</mml:mo>\n                            <mml:mn>1</mml:mn>\n                          </mml:mrow>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>Ni</mml:mi>\n                          <mml:mi>n</mml:mi>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi mathvariant=\"normal\">O</mml:mi>\n                          <mml:mrow>\n                            <mml:mn>3</mml:mn>\n                            <mml:mi>n</mml:mi>\n                            <mml:mo>+</mml:mo>\n                            <mml:mn>1</mml:mn>\n                          </mml:mrow>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>\n                    Ruddlesden-Popper nickelates observed via resonant inelastic x-ray scattering",
+    "authors": [
+      "Sophia F. R. TenHuisen",
+      "Grace A. Pan",
+      "Qi Song",
+      "Denitsa R. Baykusheva",
+      "Dan Ferenc Segedin",
+      "Berit H. Goodge",
+      "Hanjong Paik",
+      "Jonathan Pelliciari",
+      "Valentina Bisogni",
+      "Yanhong Gu",
+      "Stefano Agrestini",
+      "Abhishek Nag",
+      "Mirian García-Fernández",
+      "Ke-Jin Zhou",
+      "Lena F. Kourkoutis",
+      "Charles M. Brooks",
+      "Julia A. Mundy",
+      "Mark P. M. Dean",
+      "Matteo Mitrano"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-04-22",
+    "online_date": "2025-04-22",
+    "journal": "Physical Review B",
+    "volume": "111",
+    "pages": "165145",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.111.165145",
+      "https://openalex.org/W4409666519",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1002/anie.202422789",
+    "title": "A Metastable Oxygen Redox Cathode for Lithium‐Ion Batteries",
+    "raw_title": "A Metastable Oxygen Redox Cathode for Lithium‐Ion Batteries",
+    "authors": [
+      "Yanfang Wang",
+      "Cheng Li",
+      "Yingzhi Li",
+      "Raquel de Benito",
+      "Jacob Williams",
+      "Joshua M. Stratford",
+      "Zhiqiang Li",
+      "Chun Zeng",
+      "Ning Qin",
+      "Hongzhi Wang",
+      "Yulin Cao",
+      "Dominic Gardner",
+      "Wilgner Lima da Silva",
+      "Sahil Tippireddy",
+      "Qingmeng Gan",
+      "Fangchang Zhang",
+      "Wen Luo",
+      "Joshua W. Makepeace",
+      "Ke‐Jin Zhou",
+      "Kaili Zhang",
+      "Fucai Zhang",
+      "Phoebe K. Allan",
+      "Zhouguang Lu"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-04-11",
+    "online_date": "2025-02-11",
+    "journal": "Angewandte Chemie International Edition",
+    "volume": "64",
+    "pages": "e202422789",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1002/anie.202422789",
+      "sources/crossref-extra-01.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.134.146501",
+    "title": "Doping Dependence of 2-Spinon Excitations in the Doped 1D Cuprate Ba 2 CuO 3 + δ",
+    "raw_title": "Doping Dependence of 2-Spinon Excitations in the Doped 1D Cuprate\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mrow>\n                              <mml:mi>Ba</mml:mi>\n                            </mml:mrow>\n                            <mml:mrow>\n                              <mml:mn>2</mml:mn>\n                            </mml:mrow>\n                          </mml:msub>\n                        </mml:mrow>\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mrow>\n                              <mml:mi>CuO</mml:mi>\n                            </mml:mrow>\n                            <mml:mrow>\n                              <mml:mn>3</mml:mn>\n                              <mml:mo>+</mml:mo>\n                              <mml:mi>δ</mml:mi>\n                            </mml:mrow>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:mrow>\n                    </mml:math>",
+    "authors": [
+      "Jiarui Li",
+      "Daniel Jost",
+      "Ta Tang",
+      "Ruohan Wang",
+      "Yong Zhong",
+      "Zhuoyu Chen",
+      "Mirian Garcia-Fernandez",
+      "Jonathan Pelliciari",
+      "Valentina Bisogni",
+      "Brian Moritz",
+      "Ke-Jin Zhou",
+      "Yao Wang",
+      "Thomas P. Devereaux",
+      "Wei-Sheng Lee",
+      "Zhi-Xun Shen"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-04-08",
+    "online_date": "2025-04-08",
+    "journal": "Physical Review Letters",
+    "volume": "134",
+    "pages": "146501",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.134.146501",
+      "https://openalex.org/W4409244934",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1016/j.matt.2024.11.032",
+    "title": "Factors affecting capacity and voltage fading in disordered rocksalt cathodes for lithium-ion batteries",
+    "raw_title": "Factors affecting capacity and voltage fading in disordered rocksalt cathodes for lithium-ion batteries",
+    "authors": [
+      "Liquan Pi",
+      "Erik Björklund",
+      "Gregory J. Rees",
+      "Weixin Song",
+      "Chen Gong",
+      "John-Joseph Marie",
+      "Xiangwen Gao",
+      "Shengda D. Pu",
+      "Mikkel Juelsholt",
+      "Philip A. Chater",
+      "Joohyuk Park",
+      "Min Gyu Kim",
+      "Jaewon Choi",
+      "Stefano Agrestini",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Alex W. Robertson",
+      "Robert S. Weatherup",
+      "Robert A. House",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-03",
+    "online_date": "",
+    "journal": "Matter",
+    "volume": "8",
+    "pages": "101938",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1016/j.matt.2024.11.032",
+      "https://openalex.org/W4405638470",
+      "sources/crossref-extra-07.json"
+    ]
+  },
+  {
+    "doi": "10.1021/acs.nanolett.4c06557",
+    "title": "Topochemical Synthesis and Electronic Structure of High-Crystallinity Infinite-Layer Nickelates on an Orthorhombic Substrate",
+    "raw_title": "Topochemical Synthesis and Electronic Structure of High-Crystallinity Infinite-Layer Nickelates on an Orthorhombic Substrate",
+    "authors": [
+      "Zhengang Dong",
+      "Marios Hadjimichael",
+      "Bernat Mundet",
+      "Jaewon Choi",
+      "Charles C. Tam",
+      "Mirian Garcia-Fernandez",
+      "Stefano Agrestini",
+      "Claribel Domínguez",
+      "Regan Bhatta",
+      "Yue Yu",
+      "Yufeng Liang",
+      "Zhenping Wu",
+      "Jean-Marc Triscone",
+      "Chunjing Jia",
+      "Ke-Jin Zhou",
+      "Danfeng Li"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2025,
+    "date": "2025-01-22",
+    "online_date": "2025-01-09",
+    "journal": "Nano Letters",
+    "volume": "25",
+    "pages": "1233-1241",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1021/acs.nanolett.4c06557",
+      "https://openalex.org/W4406218208",
+      "sources/crossref-extra-13.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevresearch.6.043184",
+    "title": "Impact of electron correlations on two-particle charge response in electron- and hole-doped cuprates",
+    "raw_title": "Impact of electron correlations on two-particle charge response in electron- and hole-doped cuprates",
+    "authors": [
+      "Abhishek Nag",
+      "Luciano Zinni",
+      "Jaewon Choi",
+      "J. Li",
+      "Sijia Tu",
+      "A. C. Walters",
+      "S. Agrestini",
+      "S. M. Hayden",
+      "Matías Bejas",
+      "Zefeng Lin",
+      "H. Yamase",
+      "Kui Jin",
+      "M. García-Fernández",
+      "J. Fink",
+      "Andrés Greco",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-11-21",
+    "online_date": "2024-11-21",
+    "journal": "Physical Review Research",
+    "volume": "6",
+    "pages": "043184",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevresearch.6.043184",
+      "https://openalex.org/W4404595822",
+      "sources/crossref-extra-14.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-024-53863-5",
+    "title": "Electronic and magnetic excitations in La3Ni2O7",
+    "raw_title": "Electronic and magnetic excitations in La3Ni2O7",
+    "authors": [
+      "Xiaoyang Chen",
+      "Jaewon Choi",
+      "Zhicheng Jiang",
+      "Jiong Mei",
+      "Kun Jiang",
+      "Jie Li",
+      "Stefano Agrestini",
+      "Mirian Garcia-Fernandez",
+      "Hualei Sun",
+      "Xing Huang",
+      "Dawei Shen",
+      "Meng Wang",
+      "Jiangping Hu",
+      "Yi Lu",
+      "Ke-Jin Zhou",
+      "Donglai Feng"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-11-06",
+    "online_date": "2024-11-06",
+    "journal": "Nature Communications",
+    "volume": "15",
+    "pages": "9597",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-024-53863-5",
+      "https://openalex.org/W4404105501",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-024-53152-1",
+    "title": "Spin waves and orbital contribution to ferromagnetism in a topological metal",
+    "raw_title": "Spin waves and orbital contribution to ferromagnetism in a topological metal",
+    "authors": [
+      "Wenliang Zhang",
+      "Teguh Citra Asmara",
+      "Yi Tseng",
+      "Junbo Li",
+      "Yimin Xiong",
+      "Yuan Wei",
+      "Tianlun Yu",
+      "Carlos William Galdino",
+      "Zhijia Zhang",
+      "Kurt Kummer",
+      "Vladimir N. Strocov",
+      "Y. Soh",
+      "Thorsten Schmitt",
+      "Gabriel Aeppli"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2024,
+    "date": "2024-10-16",
+    "online_date": "2024-10-16",
+    "journal": "Nature Communications",
+    "volume": "15",
+    "pages": "8905",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-024-53152-1",
+      "https://openalex.org/W4403472535",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-024-52935-w",
+    "title": "Dynamic Jahn-Teller effect in the strong spin-orbit coupling regime",
+    "raw_title": "Dynamic Jahn-Teller effect in the strong spin-orbit coupling regime",
+    "authors": [
+      "Ivica Živković",
+      "Jian-Rui Soh",
+      "Oleg Malanyuk",
+      "Ravi Yadav",
+      "Federico Pisani",
+      "Aria M. Tehrani",
+      "Davor Tolj",
+      "Jana Pasztorova",
+      "Daigorou Hirai",
+      "Yuan Wei",
+      "Wenliang Zhang",
+      "Carlos Galdino",
+      "Tianlun Yu",
+      "Kenji Ishii",
+      "Albin Demuer",
+      "Oleg V. Yazyev",
+      "Thorsten Schmitt",
+      "Henrik M. Rønnow"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2024,
+    "date": "2024-10-04",
+    "online_date": "2024-10-04",
+    "journal": "Nature Communications",
+    "volume": "15",
+    "pages": "8587",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-024-52935-w",
+      "https://openalex.org/W4403087101",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-024-52124-9",
+    "title": "Evolution from a charge-ordered insulator to a high-temperature superconductor in Bi2Sr2(Ca,Dy)Cu2O8+δ",
+    "raw_title": "Evolution from a charge-ordered insulator to a high-temperature superconductor in Bi2Sr2(Ca,Dy)Cu2O8+δ",
+    "authors": [
+      "Changwei Zou",
+      "Jaewon Choi",
+      "Qizhi Li",
+      "Shusen Ye",
+      "Chaohui Yin",
+      "Mirian Garcia-Fernandez",
+      "Stefano Agrestini",
+      "Qingzheng Qiu",
+      "Xinqiang Cai",
+      "Qian Xiao",
+      "Xingjiang Zhou",
+      "Ke-Jin Zhou",
+      "Yayu Wang",
+      "Yingying Peng"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-09-04",
+    "online_date": "2024-09-04",
+    "journal": "Nature Communications",
+    "volume": "15",
+    "pages": "7739",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-024-52124-9",
+      "https://openalex.org/W4402212445",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1002/adma.202310668",
+    "title": "Emergence of Interfacial Magnetism in Strongly‐Correlated Nickelate‐Titanate Superlattices",
+    "raw_title": "Emergence of Interfacial Magnetism in Strongly‐Correlated Nickelate‐Titanate Superlattices",
+    "authors": [
+      "Teguh Citra Asmara",
+      "Robert J. Green",
+      "Andreas Suter",
+      "Yuan Wei",
+      "Wenliang Zhang",
+      "Daniel Knez",
+      "Grant Harris",
+      "Yi Tseng",
+      "Tianlun Yu",
+      "Davide Betto",
+      "Mirian Garcia‐Fernandez",
+      "Stefano Agrestini",
+      "Yannick Maximilian Klein",
+      "Neeraj Kumar",
+      "Carlos William Galdino",
+      "Zaher Salman",
+      "Thomas Prokscha",
+      "Marisa Medarde",
+      "Elisabeth Müller",
+      "Yona Soh",
+      "Nicholas B. Brookes",
+      "Ke‐Jin Zhou",
+      "Milan Radovic",
+      "Thorsten Schmitt"
+    ],
+    "tags": [
+      "zhang",
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-09",
+    "online_date": "2024-08-05",
+    "journal": "Advanced Materials",
+    "volume": "36",
+    "pages": "2310668",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1002/adma.202310668",
+      "https://openalex.org/W4401339407",
+      "sources/zhang-crossref-matched.json"
+    ]
+  },
+  {
+    "doi": "10.1021/jacs.4c07233",
+    "title": "Molecular O 2 Dimers and Lattice Instability in a Perovskite Electrocatalyst",
+    "raw_title": "Molecular O 2 Dimers and Lattice Instability in a Perovskite Electrocatalyst",
+    "authors": [
+      "Jan Bosse",
+      "Jian Gu",
+      "Jaewon Choi",
+      "Vladimir Roddatis",
+      "Yong-Bin Zhuang",
+      "Nagaarjhuna A. Kani",
+      "Anna Hartl",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Alessandro Nicolaou",
+      "Thomas Lippert",
+      "Jun Cheng",
+      "Andrew R. Akbashev"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-08-19",
+    "journal": "Journal of the American Chemical Society",
+    "volume": "146",
+    "pages": "23989–23997",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4401695590"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.133.066501",
+    "title": "Origin of Magnetism in a Supposedly Nonmagnetic Osmium Oxide",
+    "raw_title": "Origin of Magnetism in a Supposedly Nonmagnetic Osmium Oxide",
+    "authors": [
+      "S. Agrestini",
+      "F. Borgatti",
+      "P. Florio",
+      "J. Frassineti",
+      "D. Fiore Mosca",
+      "Q. Faure",
+      "B. Detlefs",
+      "C. J. Sahle",
+      "S. Francoual",
+      "J. Choi",
+      "M. Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "V. F. Mitrović",
+      "P. M. Woodward",
+      "G. Ghiringhelli",
+      "C. Franchini",
+      "F. Boscherini",
+      "S. Sanna",
+      "M. Moretti Sala"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-08-05",
+    "online_date": "2024-08-05",
+    "journal": "Physical Review Letters",
+    "volume": "133",
+    "pages": "066501",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.133.066501",
+      "https://openalex.org/W4401331136",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1002/aenm.202401935",
+    "title": "Reversible Electron–Holes on O in P2‐type Na0.67Li0.1Ni0.3Mn0.6O2",
+    "raw_title": "Reversible Electron–Holes on O in P2‐type Na0.67Li0.1Ni0.3Mn0.6O2",
+    "authors": [
+      "John‐Joseph Marie",
+      "Max Jenkins",
+      "Jun Chen",
+      "Gregory Rees",
+      "Veronica Cellorio",
+      "Jaewon Choi",
+      "Stefano Agrestini",
+      "Mirian Garcia‐Fernandez",
+      "Ke‐Jin Zhou",
+      "Robert A. House",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-07-26",
+    "journal": "Advanced Energy Materials",
+    "volume": "14",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4401027329"
+    ]
+  },
+  {
+    "doi": "10.1038/s42005-024-01701-x",
+    "title": "Strain-tuned incompatible magnetic exchange-interaction in La2NiO4",
+    "raw_title": "Strain-tuned incompatible magnetic exchange-interaction in La2NiO4",
+    "authors": [
+      "Izabela Biało",
+      "Leonardo Martinelli",
+      "Gabriele De Luca",
+      "Paul Worm",
+      "Annabella Drewanowski",
+      "Simon Jöhr",
+      "Jaewon Choi",
+      "Mirian Garcia-Fernandez",
+      "Stefano Agrestini",
+      "Ke-Jin Zhou",
+      "Kurt Kummer",
+      "Nicholas B. Brookes",
+      "Luo Guo",
+      "Anthony Edgeton",
+      "Chang B. Eom",
+      "Jan M. Tomczak",
+      "Karsten Held",
+      "Marta Gibert",
+      "Qisi Wang",
+      "Johan Chang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-07-12",
+    "online_date": "2024-07-12",
+    "journal": "Communications Physics",
+    "volume": "7",
+    "pages": "230",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s42005-024-01701-x",
+      "https://openalex.org/W4400578733",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s43586-024-00322-6",
+    "title": "Resonant inelastic X-ray scattering",
+    "raw_title": "Resonant inelastic X-ray scattering",
+    "authors": [
+      "Frank M. F. de Groot",
+      "Maurits W. Haverkort",
+      "Hebatalla Elnaggar",
+      "Amélie Juhin",
+      "Ke-Jin Zhou",
+      "Pieter Glatzel"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-07-04",
+    "online_date": "2024-07-04",
+    "journal": "Nature Reviews Methods Primers",
+    "volume": "4",
+    "pages": "45",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s43586-024-00322-6",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-024-49940-4",
+    "title": "Magnetic excitations in strained infinite-layer nickelate PrNiO2 films",
+    "raw_title": "Magnetic excitations in strained infinite-layer nickelate PrNiO2 films",
+    "authors": [
+      "Qiang Gao",
+      "Shiyu Fan",
+      "Qisi Wang",
+      "Jiarui Li",
+      "Xiaolin Ren",
+      "Izabela Biało",
+      "Annabella Drewanowski",
+      "Pascal Rothenbühler",
+      "Jaewon Choi",
+      "Ronny Sutarto",
+      "Yao Wang",
+      "Tao Xiang",
+      "Jiangping Hu",
+      "Ke-Jin Zhou",
+      "Valentina Bisogni",
+      "Riccardo Comin",
+      "J. Chang",
+      "Jonathan Pelliciari",
+      "X. J. Zhou",
+      "Zhihai Zhu"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-07-03",
+    "online_date": "2024-07-03",
+    "journal": "Nature Communications",
+    "volume": "15",
+    "pages": "5576",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-024-49940-4",
+      "https://openalex.org/W4400306945",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.109.235126",
+    "title": "Spin fluctuations sufficient to mediate superconductivity in nickelates",
+    "raw_title": "Spin fluctuations sufficient to mediate superconductivity in nickelates",
+    "authors": [
+      "Paul Worm",
+      "Qisi Wang",
+      "Motoharu Kitatani",
+      "Izabela Biało",
+      "Qiang Gao",
+      "Xiaolin Ren",
+      "Jaewon Choi",
+      "Diana Csontosová",
+      "Ke-Jin Zhou",
+      "Xingjiang Zhou",
+      "Zhihai Zhu",
+      "Liang Si",
+      "Johan Chang",
+      "Jan M. Tomczak",
+      "Karsten Held"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-06-12",
+    "journal": "Physical Review B",
+    "volume": "109",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4399571105"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.109.235106",
+    "title": "Investigation of spin excitations and charge order in bulk crystals of the infinite-layer nickelate LaNiO 2",
+    "raw_title": "Investigation of spin excitations and charge order in bulk crystals of the infinite-layer nickelate\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:msub>\n                        <mml:mi>LaNiO</mml:mi>\n                        <mml:mn>2</mml:mn>\n                      </mml:msub>\n                    </mml:math>",
+    "authors": [
+      "S. Hayashida",
+      "V. Sundaramurthy",
+      "P. Puphal",
+      "M. Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "B. Fenk",
+      "M. Isobe",
+      "M. Minola",
+      "Y.-M. Wu",
+      "Y. E. Suyolcu",
+      "P. A. van Aken",
+      "B. Keimer",
+      "M. Hepting"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-06-03",
+    "online_date": "2024-06-03",
+    "journal": "Physical Review B",
+    "volume": "109",
+    "pages": "235106",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.109.235106",
+      "https://openalex.org/W4392427530",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41563-024-01833-z",
+    "title": "Trapped O2 and the origin of voltage fade in layered Li-rich cathodes",
+    "raw_title": "Trapped O2 and the origin of voltage fade in layered Li-rich cathodes",
+    "authors": [
+      "John-Joseph Marie",
+      "Robert A. House",
+      "Gregory J. Rees",
+      "Alex W. Robertson",
+      "Max Jenkins",
+      "Jun Chen",
+      "Stefano Agrestini",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-06",
+    "online_date": "2024-03-01",
+    "journal": "Nature Materials",
+    "volume": "23",
+    "pages": "818-825",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41563-024-01833-z",
+      "https://openalex.org/W4392385779",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1007/s11467-023-1368-1",
+    "title": "Optimization for epitaxial fabrication of infinite-layer nickelate superconductors",
+    "raw_title": "Optimization for epitaxial fabrication of infinite-layer nickelate superconductors",
+    "authors": [
+      "Minghui Xu",
+      "Yan Zhao",
+      "Xiang Ding",
+      "Huaqian Leng",
+      "Shu Zhang",
+      "Jie Gong",
+      "Haiyan Xiao",
+      "Xiaotao Zu",
+      "Huiqian Luo",
+      "Ke-Jin Zhou",
+      "Bing Huang",
+      "Liang Qiao"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-06",
+    "online_date": "2023-12-28",
+    "journal": "Frontiers of Physics",
+    "volume": "19",
+    "pages": "33209",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1007/s11467-023-1368-1",
+      "https://openalex.org/W4390342341",
+      "sources/crossref-extra-06.json"
+    ]
+  },
+  {
+    "doi": "10.1093/pnasnexus/pgae100",
+    "title": "Composite antiferromagnetic and orbital order with altermagnetic properties at a cuprate/manganite interface",
+    "raw_title": "Composite antiferromagnetic and orbital order with altermagnetic properties at a cuprate/manganite interface",
+    "authors": [
+      "Subhrangsu Sarkar",
+      "Roxana Capu",
+      "Yurii G Pashkevich",
+      "Jonas Knobel",
+      "Marli R Cantarino",
+      "Abhishek Nag",
+      "Kurt Kummer",
+      "Davide Betto",
+      "Roberto Sant",
+      "Christopher W Nicholson",
+      "Jarji Khmaladze",
+      "Ke-Jin Zhou",
+      "Nicholas B Brookes",
+      "Claude Monney",
+      "Christian Bernhard"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-03-28",
+    "online_date": "2024-03-04",
+    "journal": "PNAS Nexus",
+    "volume": "3",
+    "pages": "pgae100",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1093/pnasnexus/pgae100",
+      "https://openalex.org/W4392368224",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.109.125126",
+    "title": "Detection of a two-phonon mode in a cuprate superconductor via polarimetric resonant inelastic x-ray scattering",
+    "raw_title": "Detection of a two-phonon mode in a cuprate superconductor via polarimetric resonant inelastic x-ray scattering",
+    "authors": [
+      "K. Scott",
+      "E. Kisiel",
+      "F. Yakhou",
+      "S. Agrestini",
+      "M. Garcia-Fernandez",
+      "K. Kummer",
+      "J. Choi",
+      "R. D. Zhong",
+      "J. A. Schneeloch",
+      "G. D. Gu",
+      "Ke-Jin Zhou",
+      "N. B. Brookes",
+      "A. F. Kemper",
+      "M. Minola",
+      "F. Boschini",
+      "A. Frano",
+      "A. Gozar",
+      "E. H. da Silva Neto"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-03-18",
+    "journal": "Physical Review B",
+    "volume": "109",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4392915876"
+    ]
+  },
+  {
+    "doi": "10.1038/s42256-024-00790-1",
+    "title": "Weak signal extraction enabled by deep neural network denoising of diffraction data",
+    "raw_title": "Weak signal extraction enabled by deep neural network denoising of diffraction data",
+    "authors": [
+      "Jens Oppliger",
+      "M. Michael Denner",
+      "Julia Küspert",
+      "Ruggero Frison",
+      "Qisi Wang",
+      "Alexander Morawietz",
+      "Oleh Ivashko",
+      "Ann-Christin Dippel",
+      "Martin von Zimmermann",
+      "Izabela Biało",
+      "Leonardo Martinelli",
+      "Benoît Fauqué",
+      "Jaewon Choi",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Niels Bech Christensen",
+      "Tohru Kurosawa",
+      "Naoki Momono",
+      "Migaku Oda",
+      "Fabian D. Natterer",
+      "Mark H. Fischer",
+      "Titus Neupert",
+      "Johan Chang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-02-13",
+    "journal": "Nature Machine Intelligence",
+    "volume": "6",
+    "pages": "180–186",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4391779726"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.132.066004",
+    "title": "Collective Nature of Orbital Excitations in Layered Cuprates in the Absence of Apical Oxygens",
+    "raw_title": "Collective Nature of Orbital Excitations in Layered Cuprates in the Absence of Apical Oxygens",
+    "authors": [
+      "Leonardo Martinelli",
+      "Krzysztof Wohlfeld",
+      "Jonathan Pelliciari",
+      "Riccardo Arpaia",
+      "Nicholas B. Brookes",
+      "Daniele Di Castro",
+      "Mirian G. Fernandez",
+      "Mingu Kang",
+      "Yoshiharu Krockenberger",
+      "Kurt Kummer",
+      "Daniel E. McNally",
+      "Eugenio Paris",
+      "Thorsten Schmitt",
+      "Hideki Yamamoto",
+      "Andrew Walters",
+      "Ke-Jin Zhou",
+      "Lucio Braicovich",
+      "Riccardo Comin",
+      "Marco Moretti Sala",
+      "Thomas P. Devereaux",
+      "Maria Daghofer",
+      "Giacomo Ghiringhelli"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-02-09",
+    "online_date": "2024-02-09",
+    "journal": "Physical Review Letters",
+    "volume": "132",
+    "pages": "066004",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.132.066004",
+      "https://openalex.org/W4391682750",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.132.056002",
+    "title": "Evolution of the Magnetic Excitations in Electron-Doped La2−xCexCuO4",
+    "raw_title": "Evolution of the Magnetic Excitations in Electron-Doped \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msub><mml:mrow><mml:mi>La</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn><mml:mo>−</mml:mo><mml:mi>x</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:msub><mml:mrow><mml:mi>Ce</mml:mi></mml:mrow><mml:mrow><mml:mi>x</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>CuO</mml:mi></mml:mrow><mml:mrow><mml:mn>4</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math>",
+    "authors": [
+      "X. T. Li",
+      "S. J. Tu",
+      "L. Chaix",
+      "C. Fawaz",
+      "M. d’Astuto",
+      "X. Li",
+      "F. Yakhou-Harris",
+      "K. Kummer",
+      "N. B. Brookes",
+      "M. Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Z. F. Lin",
+      "J. Yuan",
+      "K. Jin",
+      "M. P. M. Dean",
+      "X. Liu"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-02-01",
+    "online_date": "2024-02-01",
+    "journal": "Physical Review Letters",
+    "volume": "132",
+    "pages": "056002",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.132.056002",
+      "https://openalex.org/W4391430300",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.109.024512",
+    "title": "Universal orbital and magnetic structures in infinite-layer nickelates",
+    "raw_title": "Universal orbital and magnetic structures in infinite-layer nickelates",
+    "authors": [
+      "M. Rossi",
+      "H. Lu",
+      "K. Lee",
+      "B. H. Goodge",
+      "J. Choi",
+      "M. Osada",
+      "Y. Lee",
+      "D. Li",
+      "B. Y. Wang",
+      "D. Jost",
+      "S. Agrestini",
+      "M. Garcia-Fernandez",
+      "Z. X. Shen",
+      "Ke-Jin Zhou",
+      "E. Been",
+      "B. Moritz",
+      "L. F. Kourkoutis",
+      "T. P. Devereaux",
+      "H. Y. Hwang",
+      "W. S. Lee"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-01-19",
+    "online_date": "2024-01-19",
+    "journal": "Physical Review B",
+    "volume": "109",
+    "pages": "024512",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.109.024512",
+      "https://openalex.org/W4391023829",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.132.016501",
+    "title": "Nematic Spin Correlations Pervading the Phase Diagram of FeSe1−xSx",
+    "raw_title": "Nematic Spin Correlations Pervading the Phase Diagram of \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msub><mml:mrow><mml:mi>FeSe</mml:mi></mml:mrow><mml:mrow><mml:mn>1</mml:mn><mml:mo>−</mml:mo><mml:mi>x</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:msub><mml:mrow><mml:mi mathvariant=\"normal\">S</mml:mi></mml:mrow><mml:mrow><mml:mi>x</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math>",
+    "authors": [
+      "Ruixian Liu",
+      "Wenliang Zhang",
+      "Yuan Wei",
+      "Zhen Tao",
+      "Teguh C. Asmara",
+      "Yi Li",
+      "Vladimir N. Strocov",
+      "Rong Yu",
+      "Qimiao Si",
+      "Thorsten Schmitt",
+      "Xingye Lu"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2024,
+    "date": "2024-01-04",
+    "online_date": "2024-01-04",
+    "journal": "Physical Review Letters",
+    "volume": "132",
+    "pages": "016501",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.132.016501",
+      "https://openalex.org/W4390589373",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1039/d3ee04354a",
+    "title": "Does trapped O 2 form in the bulk of LiNiO 2 during charging?",
+    "raw_title": "Does trapped O 2 form in the bulk of LiNiO 2 during charging?",
+    "authors": [
+      "Mikkel Juelsholt",
+      "Jun Chen",
+      "Miguel A. Pérez-Osorio",
+      "Gregory J. Rees",
+      "Sofia De Sousa Coutinho",
+      "Helen E. Maynard-Casely",
+      "Jue Liu",
+      "Michelle Everett",
+      "Stefano Agrestini",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Robert A. House",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-01-01",
+    "journal": "Energy &amp; Environmental Science",
+    "volume": "17",
+    "pages": "2530–2540",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4392206020"
+    ]
+  },
+  {
+    "doi": "10.1039/d4ee02329c",
+    "title": "Decoupling capacity fade and voltage decay of Li-rich Mn-rich cathodes by tailoring surface reconstruction pathways",
+    "raw_title": "Decoupling capacity fade and voltage decay of Li-rich Mn-rich cathodes by tailoring surface reconstruction pathways",
+    "authors": [
+      "Gukhyun Lim",
+      "Min Kyung Cho",
+      "Jaewon Choi",
+      "Ke-Jin Zhou",
+      "Dongki Shin",
+      "Seungyun Jeon",
+      "Minhyung Kwon",
+      "A-Re Jeon",
+      "Jinkwan Choi",
+      "Seok Su Sohn",
+      "Minah Lee",
+      "Jihyun Hong"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-01-01",
+    "journal": "Energy &amp; Environmental Science",
+    "volume": "17",
+    "pages": "9623–9634",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4404251776"
+    ]
+  },
+  {
+    "doi": "10.1002/adma.202307515",
+    "title": "Universal Stripe Symmetry of Short‐Range Charge Density Waves in Cuprate Superconductors",
+    "raw_title": "Universal Stripe Symmetry of Short‐Range Charge Density Waves in Cuprate Superconductors",
+    "authors": [
+      "Jaewon Choi",
+      "Jiemin Li",
+      "Abhishek Nag",
+      "Jonathan Pelliciari",
+      "Hannah Robarts",
+      "Charles C. Tam",
+      "Andrew Walters",
+      "Stefano Agrestini",
+      "Mirian García‐Fernández",
+      "Dongjoon Song",
+      "Hiroshi Eisaki",
+      "Steve Johnston",
+      "Riccardo Comin",
+      "Hong Ding",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024-01",
+    "online_date": "2023-11-30",
+    "journal": "Advanced Materials",
+    "volume": "36",
+    "pages": "2307515",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1002/adma.202307515",
+      "https://openalex.org/W4387598132",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1039/d4cp01766h",
+    "title": "Vibrationally-resolved RIXS reveals OH-group formation in oxygen redox active Li-ion battery cathodes",
+    "raw_title": "Vibrationally-resolved RIXS reveals OH-group formation in oxygen redox active Li-ion battery cathodes",
+    "authors": [
+      "Moritz Hirsbrunner",
+      "Anastasiia Mikheenkova",
+      "Pontus Törnblom",
+      "Robert A. House",
+      "Wenliang Zhang",
+      "Teguh C. Asmara",
+      "Yuan Wei",
+      "Thorsten Schmitt",
+      "Håkan Rensmo",
+      "Soham Mukherjee",
+      "Maria Hahlin",
+      "Laurent C. Duda"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2024,
+    "date": "2024",
+    "online_date": "2024",
+    "journal": "Physical Chemistry Chemical Physics",
+    "volume": "26",
+    "pages": "19460-19468",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1039/d4cp01766h",
+      "https://openalex.org/W4400257145",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1039/d3ta05516g",
+    "title": "The role of oxygen in automotive grade lithium-ion battery cathodes: an atomistic survey of ageing",
+    "raw_title": "The role of oxygen in automotive grade lithium-ion battery cathodes: an atomistic survey of ageing",
+    "authors": [
+      "Anastasiia Mikheenkova",
+      "Soham Mukherjee",
+      "Moritz Hirsbrunner",
+      "Pontus Törnblom",
+      "Cheuk-Wai Tai",
+      "Carlo U. Segre",
+      "Yujia Ding",
+      "Wenliang Zhang",
+      "Teguh Citra Asmara",
+      "Yuan Wei",
+      "Thorsten Schmitt",
+      "Håkan Rensmo",
+      "Laurent Duda",
+      "Maria Hahlin"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2024,
+    "date": "2024",
+    "online_date": "2024",
+    "journal": "Journal of Materials Chemistry A",
+    "volume": "12",
+    "pages": "2465-2478",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1039/d3ta05516g",
+      "https://openalex.org/W4389481741",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.7498/aps.73.20241009",
+    "title": "Resonant inelastic X-ray scattering applications in quantum materials",
+    "raw_title": "Resonant inelastic X-ray scattering applications in quantum materials",
+    "authors": [
+      "Ke-Jin Zhou",
+      ""
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2024,
+    "date": "2024",
+    "online_date": "",
+    "journal": "Acta Physica Sinica",
+    "volume": "73",
+    "pages": "197301",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.7498/aps.73.20241009",
+      "https://openalex.org/W4402232633",
+      "sources/zhou-crossref-matched.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-023-42961-5",
+    "title": "Signature of quantum criticality in cuprates by charge density fluctuations",
+    "raw_title": "Signature of quantum criticality in cuprates by charge density fluctuations",
+    "authors": [
+      "Riccardo Arpaia",
+      "Leonardo Martinelli",
+      "Marco Moretti Sala",
+      "Sergio Caprara",
+      "Abhishek Nag",
+      "Nicholas B. Brookes",
+      "Pietro Camisa",
+      "Qizhi Li",
+      "Qiang Gao",
+      "Xingjiang Zhou",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Enrico Schierle",
+      "Thilo Bauch",
+      "Ying Ying Peng",
+      "Carlo Di Castro",
+      "Marco Grilli",
+      "Floriana Lombardi",
+      "Lucio Braicovich",
+      "Giacomo Ghiringhelli"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-11-08",
+    "online_date": "2023-11-08",
+    "journal": "Nature Communications",
+    "volume": "14",
+    "pages": "7198",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-023-42961-5",
+      "https://openalex.org/W4388491979",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1126/sciadv.adg3710",
+    "title": "Low-energy quasi-circular electron correlations with charge order wavelength in Bi 2 Sr 2 CaCu 2 O 8+δ",
+    "raw_title": "Low-energy quasi-circular electron correlations with charge order wavelength in Bi 2 Sr 2 CaCu 2 O 8+δ",
+    "authors": [
+      "Kirsty Scott",
+      "Elliot Kisiel",
+      "Timothy J. Boyle",
+      "Rourav Basak",
+      "Gaëtan Jargot",
+      "Sarmistha Das",
+      "Stefano Agrestini",
+      "Mirian Garcia-Fernandez",
+      "Jaewon Choi",
+      "Jonathan Pelliciari",
+      "Jiemin Li",
+      "Yi-De Chuang",
+      "Ruidan Zhong",
+      "John A. Schneeloch",
+      "Genda Gu",
+      "François Légaré",
+      "Alexander F. Kemper",
+      "Ke-Jin Zhou",
+      "Valentina Bisogni",
+      "Santiago Blanco-Canosa",
+      "Alex Frano",
+      "Fabio Boschini",
+      "Eduardo H. da Silva Neto"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-07-19",
+    "journal": "Science Advances",
+    "volume": "9",
+    "pages": "eadg3710",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4384819996"
+    ]
+  },
+  {
+    "doi": "10.1038/s41586-023-06016-5",
+    "title": "Chiral phonons in quartz probed by X-rays",
+    "raw_title": "Chiral phonons in quartz probed by X-rays",
+    "authors": [
+      "Hiroki Ueda",
+      "Mirian García-Fernández",
+      "Stefano Agrestini",
+      "Carl P. Romao",
+      "Jeroen van den Brink",
+      "Nicola A. Spaldin",
+      "Ke-Jin Zhou",
+      "Urs Staub"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-06-29",
+    "online_date": "2023-06-07",
+    "journal": "Nature",
+    "volume": "618",
+    "pages": "946-950",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41586-023-06016-5",
+      "https://openalex.org/W4379768080",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s42005-023-01250-9",
+    "title": "Momentum-resolved spin-conserving two-triplon bound state and continuum in a cuprate ladder",
+    "raw_title": "Momentum-resolved spin-conserving two-triplon bound state and continuum in a cuprate ladder",
+    "authors": [
+      "Yi Tseng",
+      "Eugenio Paris",
+      "Kai P. Schmidt",
+      "Wenliang Zhang",
+      "Teguh Citra Asmara",
+      "Rabindranath Bag",
+      "Vladimir N. Strocov",
+      "Surjeet Singh",
+      "Justine Schlappa",
+      "Henrik M. Rønnow",
+      "Thorsten Schmitt"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2023,
+    "date": "2023-06-12",
+    "online_date": "2023-06-12",
+    "journal": "Communications Physics",
+    "volume": "6",
+    "pages": "138",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s42005-023-01250-9",
+      "https://openalex.org/W4380319555",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-023-38341-8",
+    "title": "Magnetic excitations beyond the single- and double-magnons",
+    "raw_title": "Magnetic excitations beyond the single- and double-magnons",
+    "authors": [
+      "Hebatalla Elnaggar",
+      "Abhishek Nag",
+      "Maurits W. Haverkort",
+      "Mirian Garcia-Fernandez",
+      "Andrew Walters",
+      "Ru-Pan Wang",
+      "Ke-Jin Zhou",
+      "Frank de Groot"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-05-12",
+    "online_date": "2023-05-12",
+    "journal": "Nature Communications",
+    "volume": "14",
+    "pages": "2749",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-023-38341-8",
+      "https://openalex.org/W4376273263",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.107.115164",
+    "title": "Orbital selective coupling in CeRh3B2 : Coexistence of high Curie and high Kondo temperatures",
+    "raw_title": "Orbital selective coupling in CeRh3B2 : Coexistence of high Curie and high Kondo temperatures",
+    "authors": [
+      "Andrea Amorese",
+      "Philipp Hansmann",
+      "Andrea Marino",
+      "Peter Körner",
+      "Thomas Willers",
+      "Andrew Walters",
+      "Ke-Jin Zhou",
+      "Kurt Kummer",
+      "Nicholas B. Brookes",
+      "Hong-Ji Lin",
+      "Chien-Te Chen",
+      "Pascal Lejay",
+      "Maurits W. Haverkort",
+      "Liu Hao Tjeng",
+      "Andrea Severing"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-03-29",
+    "journal": "Physical Review B",
+    "volume": "107",
+    "pages": "115164",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4361287177"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.107.l121108",
+    "title": "Evolution of orbital excitations from insulating to superconducting MgTi2O4 films",
+    "raw_title": "Evolution of orbital excitations from insulating to superconducting \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:msub><mml:mrow><mml:mi>MgTi</mml:mi></mml:mrow><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mrow><mml:mi mathvariant=\"normal\">O</mml:mi></mml:mrow><mml:mn>4</mml:mn></mml:msub></mml:math>\n films",
+    "authors": [
+      "Qizhi Li",
+      "Abhishek Nag",
+      "Xiquan Zheng",
+      "Fucong Chen",
+      "Jie Yuan",
+      "Kui Jin",
+      "Yi Lu",
+      "Ke-Jin Zhou",
+      "Yingying Peng"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-03-22",
+    "online_date": "2023-03-22",
+    "journal": "Physical Review B",
+    "volume": "107",
+    "pages": "L121108",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.107.l121108",
+      "https://openalex.org/W4353063397",
+      "sources/zhou-crossref-matched.json"
+    ]
+  },
+  {
+    "doi": "10.1103/prxenergy.2.013005",
+    "title": "Oxygen-Redox Activity in Non-Lithium-Excess Tungsten-Doped Li Ni O 2 Cathode",
+    "raw_title": "Oxygen-Redox Activity in Non-Lithium-Excess Tungsten-Doped\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\" overflow=\"scroll\">\n                      <mml:msub>\n                        <mml:mrow>\n                          <mml:mi>Li</mml:mi>\n                          <mml:mi>Ni</mml:mi>\n                          <mml:mi mathvariant=\"normal\">O</mml:mi>\n                        </mml:mrow>\n                        <mml:mn>2</mml:mn>\n                      </mml:msub>\n                    </mml:math>\n                    Cathode",
+    "authors": [
+      "A.S. Menon",
+      "B.J. Johnston",
+      "S.G. Booth",
+      "L. Zhang",
+      "K. Kress",
+      "B.E. Murdock",
+      "G. Paez Fajardo",
+      "N.N. Anthonisamy",
+      "N. Tapia-Ruiz",
+      "S. Agrestini",
+      "M. Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "P.K. Thakur",
+      "T.L. Lee",
+      "A.J. Nedoma",
+      "S.A. Cussen",
+      "L.F.J. Piper"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-03-13",
+    "online_date": "2023-03-13",
+    "journal": "PRX Energy",
+    "volume": "2",
+    "pages": "013005",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/prxenergy.2.013005",
+      "https://openalex.org/W4361199802",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41586-022-05657-2",
+    "title": "Critical role of hydrogen for superconductivity in nickelates",
+    "raw_title": "Critical role of hydrogen for superconductivity in nickelates",
+    "authors": [
+      "Xiang Ding",
+      "Charles C. Tam",
+      "Xuelei Sui",
+      "Yan Zhao",
+      "Minghui Xu",
+      "Jaewon Choi",
+      "Huaqian Leng",
+      "Ji Zhang",
+      "Mei Wu",
+      "Haiyan Xiao",
+      "Xiaotao Zu",
+      "Mirian Garcia-Fernandez",
+      "Stefano Agrestini",
+      "Xiaoqiang Wu",
+      "Qingyuan Wang",
+      "Peng Gao",
+      "Sean Li",
+      "Bing Huang",
+      "Ke-Jin Zhou",
+      "Liang Qiao"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-03-02",
+    "online_date": "2023-03-01",
+    "journal": "Nature",
+    "volume": "615",
+    "pages": "50-55",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41586-022-05657-2",
+      "https://openalex.org/W4322738897",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.107.075159",
+    "title": "Hole doping dependent electronic instability and electron-phonon coupling in infinite-layer nickelates",
+    "raw_title": "Hole doping dependent electronic instability and electron-phonon coupling in infinite-layer nickelates",
+    "authors": [
+      "Xuelei Sui",
+      "Jianfeng Wang",
+      "Chao Chen",
+      "Xiang Ding",
+      "Ke-Jin Zhou",
+      "Chao Cao",
+      "Liang Qiao",
+      "Haiqing Lin",
+      "Bing Huang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-02-28",
+    "journal": "Physical Review B",
+    "volume": "107",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4322626412"
+    ]
+  },
+  {
+    "doi": "10.1038/s41560-023-01211-0",
+    "title": "Delocalized electron holes on oxygen in a battery cathode",
+    "raw_title": "Delocalized electron holes on oxygen in a battery cathode",
+    "authors": [
+      "Robert A. House",
+      "Gregory J. Rees",
+      "Kit McColl",
+      "John-Joseph Marie",
+      "Mirian Garcia-Fernandez",
+      "Abhishek Nag",
+      "Ke-Jin Zhou",
+      "Simon Cassidy",
+      "Benjamin J. Morgan",
+      "M. Saiful Islam",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2023,
+    "date": "2023-02-16",
+    "online_date": "2023-02-16",
+    "journal": "Nature Energy",
+    "volume": "8",
+    "pages": "351-360",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41560-023-01211-0",
+      "https://openalex.org/W4321078070",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41535-023-00539-w",
+    "title": "Fate of charge order in overdoped La-based cuprates",
+    "raw_title": "Fate of charge order in overdoped La-based cuprates",
+    "authors": [
+      "K. von Arx",
+      "Qisi Wang",
+      "S. Mustafi",
+      "D. G. Mazzone",
+      "M. Horio",
+      "D. John Mukkattukavil",
+      "E. Pomjakushina",
+      "S. Pyon",
+      "T. Takayama",
+      "H. Takagi",
+      "T. Kurosawa",
+      "N. Momono",
+      "M. Oda",
+      "N. B. Brookes",
+      "D. Betto",
+      "Wenliang Zhang",
+      "T. C. Asmara",
+      "Y. Tseng",
+      "T. Schmitt",
+      "Y. Sassa",
+      "J. Chang"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2023,
+    "date": "2023-01-19",
+    "online_date": "2023-01-19",
+    "journal": "npj Quantum Materials",
+    "volume": "8",
+    "pages": "7",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41535-023-00539-w",
+      "https://openalex.org/W4317436074",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41535-022-00528-5",
+    "title": "Unraveling the nature of spin excitations disentangled from charge contributions in a doped cuprate superconductor",
+    "raw_title": "Unraveling the nature of spin excitations disentangled from charge contributions in a doped cuprate superconductor",
+    "authors": [
+      "Wenliang Zhang",
+      "Cliò Efthimia Agrapidis",
+      "Yi Tseng",
+      "Teguh Citra Asmara",
+      "Eugenio Paris",
+      "Vladimir N. Strocov",
+      "Enrico Giannini",
+      "Satoshi Nishimoto",
+      "Krzysztof Wohlfeld",
+      "Thorsten Schmitt"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2022,
+    "date": "2022-12-31",
+    "online_date": "2022-12-31",
+    "journal": "npj Quantum Materials",
+    "volume": "7",
+    "pages": "123",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41535-022-00528-5",
+      "https://openalex.org/W4313396909",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-022-34933-y",
+    "title": "Correlation driven near-flat band Stoner excitations in a Kagome magnet",
+    "raw_title": "Correlation driven near-flat band Stoner excitations in a Kagome magnet",
+    "authors": [
+      "Abhishek Nag",
+      "Yiran Peng",
+      "Jiemin Li",
+      "S. Agrestini",
+      "H. C. Robarts",
+      "Mirian García-Fernández",
+      "A. C. Walters",
+      "Qi Wang",
+      "Qiangwei Yin",
+      "Hechang Lei",
+      "Zhiping Yin",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-11-28",
+    "online_date": "2022-11-28",
+    "journal": "Nature Communications",
+    "volume": "13",
+    "pages": "7317",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-022-34933-y",
+      "https://openalex.org/W4310193540",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.106.155109",
+    "title": "Identification of a characteristic doping for charge order phenomena in Bi-2212 cuprates via RIXS",
+    "raw_title": "Identification of a characteristic doping for charge order phenomena in Bi-2212 cuprates via RIXS",
+    "authors": [
+      "Haiyu Lu",
+      "Makoto Hashimoto",
+      "Su-Di Chen",
+      "Shigeyuki Ishida",
+      "Dongjoon Song",
+      "Hiroshi Eisaki",
+      "Abhishek Nag",
+      "Mirian Garcia-Fernandez",
+      "Riccardo Arpaia",
+      "Giacomo Ghiringhelli",
+      "Lucio Braicovich",
+      "Jan Zaanen",
+      "Brian Moritz",
+      "Kurt Kummer",
+      "Nicholas B. Brookes",
+      "Ke-Jin Zhou",
+      "Zhi-Xun Shen",
+      "Thomas P. Devereaux",
+      "Wei-Sheng Lee"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-10-04",
+    "online_date": "2022-10-04",
+    "journal": "Physical Review B",
+    "volume": "106",
+    "pages": "155109",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.106.155109",
+      "https://openalex.org/W4300979590",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41563-022-01330-1",
+    "title": "Charge density waves in infinite-layer NdNiO2 nickelates",
+    "raw_title": "Charge density waves in infinite-layer NdNiO2 nickelates",
+    "authors": [
+      "Charles C. Tam",
+      "Jaewon Choi",
+      "Xiang Ding",
+      "Stefano Agrestini",
+      "Abhishek Nag",
+      "Mei Wu",
+      "Bing Huang",
+      "Huiqian Luo",
+      "Peng Gao",
+      "Mirian García-Fernández",
+      "Liang Qiao",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-10",
+    "online_date": "2022-08-18",
+    "journal": "Nature Materials",
+    "volume": "21",
+    "pages": "1116-1120",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41563-022-01330-1",
+      "https://openalex.org/W4225775934",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41535-022-00502-1",
+    "title": "Crossover of high-energy spin fluctuations from collective triplons to localized magnetic excitations in Sr14−xCaxCu24O41 ladders",
+    "raw_title": "Crossover of high-energy spin fluctuations from collective triplons to localized magnetic excitations in Sr14−xCaxCu24O41 ladders",
+    "authors": [
+      "Y. Tseng",
+      "J. Thomas",
+      "Wenliang Zhang",
+      "E. Paris",
+      "P. Puphal",
+      "R. Bag",
+      "G. Deng",
+      "T. C. Asmara",
+      "V. N. Strocov",
+      "S. Singh",
+      "E. Pomjakushina",
+      "U. Kumar",
+      "A. Nocera",
+      "H. M. Rønnow",
+      "S. Johnston",
+      "T. Schmitt"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2022,
+    "date": "2022-09-15",
+    "online_date": "2022-09-15",
+    "journal": "npj Quantum Materials",
+    "volume": "7",
+    "pages": "92",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41535-022-00502-1",
+      "https://openalex.org/W4295779581",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.106.l060406",
+    "title": "Unraveling higher-order contributions to spin excitations probed using resonant inelastic x-ray scattering",
+    "raw_title": "Unraveling higher-order contributions to spin excitations probed using resonant inelastic x-ray scattering",
+    "authors": [
+      "Umesh Kumar",
+      "Abhishek Nag",
+      "Jiemin Li",
+      "H. C. Robarts",
+      "A. C. Walters",
+      "Mirian García-Fernández",
+      "R. Saint-Martin",
+      "A. Revcolevschi",
+      "Justine Schlappa",
+      "Thorsten Schmitt",
+      "Steven Johnston",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-08-18",
+    "online_date": "2022-08-18",
+    "journal": "Physical Review B",
+    "volume": "106",
+    "pages": "L060406",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.106.l060406",
+      "https://openalex.org/W3202021466",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41535-022-00492-0",
+    "title": "Dispersionless orbital excitations in (Li,Fe)OHFeSe superconductors",
+    "raw_title": "Dispersionless orbital excitations in (Li,Fe)OHFeSe superconductors",
+    "authors": [
+      "Qian Xiao",
+      "Wenliang Zhang",
+      "Teguh Citra Asmara",
+      "Dong Li",
+      "Qizhi Li",
+      "Shilong Zhang",
+      "Yi Tseng",
+      "Xiaoli Dong",
+      "Yao Wang",
+      "Cheng-Chien Chen",
+      "Thorsten Schmitt",
+      "Yingying Peng"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2022,
+    "date": "2022-08-18",
+    "online_date": "2022-08-18",
+    "journal": "npj Quantum Materials",
+    "volume": "7",
+    "pages": "80",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41535-022-00492-0",
+      "https://openalex.org/W3206063849",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41567-022-01660-6",
+    "title": "A broken translational symmetry state in an infinite-layer nickelate",
+    "raw_title": "A broken translational symmetry state in an infinite-layer nickelate",
+    "authors": [
+      "Matteo Rossi",
+      "Motoki Osada",
+      "Jaewon Choi",
+      "Stefano Agrestini",
+      "Daniel Jost",
+      "Yonghun Lee",
+      "Haiyu Lu",
+      "Bai Yang Wang",
+      "Kyuho Lee",
+      "Abhishek Nag",
+      "Yi-De Chuang",
+      "Cheng-Tai Kuo",
+      "Sang-Jun Lee",
+      "Brian Moritz",
+      "Thomas P. Devereaux",
+      "Zhi-Xun Shen",
+      "Jun-Sik Lee",
+      "Ke-Jin Zhou",
+      "Harold Y. Hwang",
+      "Wei-Sheng Lee"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-08",
+    "online_date": "2022-07-25",
+    "journal": "Nature Physics",
+    "volume": "18",
+    "pages": "869-873",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41567-022-01660-6",
+      "https://openalex.org/W4226015012",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.129.047001",
+    "title": "Gapped Collective Charge Excitations and Interlayer Hopping in Cuprate Superconductors",
+    "raw_title": "Gapped Collective Charge Excitations and Interlayer Hopping in Cuprate Superconductors",
+    "authors": [
+      "M. Hepting",
+      "M. Bejas",
+      "A. Nag",
+      "H. Yamase",
+      "N. Coppola",
+      "D. Betto",
+      "C. Falter",
+      "M. Garcia-Fernandez",
+      "S. Agrestini",
+      "Ke-Jin Zhou",
+      "M. Minola",
+      "C. Sacco",
+      "L. Maritato",
+      "P. Orgiani",
+      "H. I. Wei",
+      "K. M. Shen",
+      "D. G. Schlom",
+      "A. Galdi",
+      "A. Greco",
+      "B. Keimer"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-07-19",
+    "online_date": "2022-07-19",
+    "journal": "Physical Review Letters",
+    "volume": "129",
+    "pages": "047001",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.129.047001",
+      "https://openalex.org/W4283731844",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41567-022-01603-1",
+    "title": "Spin-excitation anisotropy in the nematic state of detwinned FeSe",
+    "raw_title": "Spin-excitation anisotropy in the nematic state of detwinned FeSe",
+    "authors": [
+      "Xingye Lu",
+      "Wenliang Zhang",
+      "Yi Tseng",
+      "Ruixian Liu",
+      "Zhen Tao",
+      "Eugenio Paris",
+      "Panpan Liu",
+      "Tong Chen",
+      "Vladimir N. Strocov",
+      "Yu Song",
+      "Rong Yu",
+      "Qimiao Si",
+      "Pengcheng Dai",
+      "Thorsten Schmitt"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2022,
+    "date": "2022-07",
+    "online_date": "2022-05-19",
+    "journal": "Nature Physics",
+    "volume": "18",
+    "pages": "806-812",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41567-022-01603-1",
+      "https://openalex.org/W4280488725",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevx.12.021068",
+    "title": "Resonant Inelastic X-Ray Scattering Study of Electron-Exciton Coupling in High- Tc Cuprates",
+    "raw_title": "Resonant Inelastic X-Ray Scattering Study of Electron-Exciton Coupling in High- Tc Cuprates",
+    "authors": [
+      "F. Barantani",
+      "M. K. Tran",
+      "I. Madan",
+      "I. Kapon",
+      "N. Bachar",
+      "T. C. Asmara",
+      "E. Paris",
+      "Y. Tseng",
+      "W. Zhang",
+      "Y. Hu",
+      "E. Giannini",
+      "G. Gu",
+      "T. P. Devereaux",
+      "C. Berthod",
+      "F. Carbone",
+      "T. Schmitt",
+      "D. van der Marel"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2022,
+    "date": "2022-06-29",
+    "journal": "Physical Review X",
+    "volume": "12",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4287025489"
+    ]
+  },
+  {
+    "doi": "10.3389/fphy.2022.886459",
+    "title": "Nematic Fluctuations in the Non-Superconducting Iron Pnictide BaFe1.9−xNi0.1CrxAs2",
+    "raw_title": "Nematic Fluctuations in the Non-Superconducting Iron Pnictide BaFe1.9−xNi0.1CrxAs2",
+    "authors": [
+      "Dongliang Gong",
+      "Ming Yi",
+      "Meng Wang",
+      "Tao Xie",
+      "Wenliang Zhang",
+      "Sergey Danilkin",
+      "Guochu Deng",
+      "Xinzhi Liu",
+      "Jitae T. Park",
+      "Kazuhiko Ikeuchi",
+      "Kazuya Kamazawa",
+      "Sung-Kwan Mo",
+      "Makoto Hashimoto",
+      "Donghui Lu",
+      "Rui Zhang",
+      "Pengcheng Dai",
+      "Robert J. Birgeneau",
+      "Shiliang Li",
+      "Huiqian Luo"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2022,
+    "date": "2022-06-13",
+    "journal": "Frontiers in Physics",
+    "volume": "10",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W4224948061"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-022-30918-z",
+    "title": "Paramagnons and high-temperature superconductivity in a model family of cuprates",
+    "raw_title": "Paramagnons and high-temperature superconductivity in a model family of cuprates",
+    "authors": [
+      "Lichen Wang",
+      "Guanhong He",
+      "Zichen Yang",
+      "Mirian Garcia-Fernandez",
+      "Abhishek Nag",
+      "Ke-Jin Zhou",
+      "Matteo Minola",
+      "Matthieu Le Tacon",
+      "Bernhard Keimer",
+      "Yingying Peng",
+      "Yuan Li"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-06-07",
+    "online_date": "2022-06-07",
+    "journal": "Nature Communications",
+    "volume": "13",
+    "pages": "3163",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-022-30918-z",
+      "https://openalex.org/W4282019682",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevresearch.4.023108",
+    "title": "Charge-Transfer and d d excitations in AgF 2",
+    "raw_title": "Charge-Transfer and d d excitations in AgF 2",
+    "authors": [
+      "Nimrod Bachar",
+      "Kacper Koteras",
+      "Jakub Gawraczynski",
+      "Waldemar Trzciński",
+      "Józef Paszula",
+      "Riccardo Piombo",
+      "Paolo Barone",
+      "Zoran Mazej",
+      "Giacomo Ghiringhelli",
+      "Abhishek Nag",
+      "Ke-Jin Zhou",
+      "José Lorenzana",
+      "Dirk van der Marel",
+      "Wojciech Grochala"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-05-09",
+    "journal": "Physical Review Research",
+    "volume": "4",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W3160171068"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-022-30065-5",
+    "title": "Quadrupolar magnetic excitations in an isotropic spin-1 antiferromagnet",
+    "raw_title": "Quadrupolar magnetic excitations in an isotropic spin-1 antiferromagnet",
+    "authors": [
+      "A. Nag",
+      "A. Nocera",
+      "S. Agrestini",
+      "M. Garcia-Fernandez",
+      "A. C. Walters",
+      "Sang-Wook Cheong",
+      "S. Johnston",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-04-28",
+    "online_date": "2022-04-28",
+    "journal": "Nature Communications",
+    "volume": "13",
+    "pages": "2327",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-022-30065-5",
+      "https://openalex.org/W3211372870",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-022-29465-4",
+    "title": "Uniaxial pressure induced stripe order rotation in La1.88Sr0.12CuO4",
+    "raw_title": "Uniaxial pressure induced stripe order rotation in La1.88Sr0.12CuO4",
+    "authors": [
+      "Qisi Wang",
+      "K. von Arx",
+      "D. G. Mazzone",
+      "S. Mustafi",
+      "M. Horio",
+      "J. Küspert",
+      "J. Choi",
+      "D. Bucher",
+      "H. Wo",
+      "J. Zhao",
+      "Wenliang Zhang",
+      "T. C. Asmara",
+      "Y. Sassa",
+      "M. Månsson",
+      "N. B. Christensen",
+      "M. Janoschek",
+      "T. Kurosawa",
+      "N. Momono",
+      "M. Oda",
+      "M. H. Fischer",
+      "T. Schmitt",
+      "J. Chang"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2022,
+    "date": "2022-04-04",
+    "online_date": "2022-04-04",
+    "journal": "Nature Communications",
+    "volume": "13",
+    "pages": "1795",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-022-29465-4",
+      "https://openalex.org/W4221166814",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1021/acs.chemmater.1c02569",
+    "title": "Cascade of Spin-State Transitions in the Intermetallic Marcasite FeP2",
+    "raw_title": "Cascade of Spin-State Transitions in the Intermetallic Marcasite FeP<sub>2</sub>",
+    "authors": [
+      "Qianheng Du",
+      "Yilin Wang",
+      "Yuan Wei",
+      "Robert Joseph Koch",
+      "Lijun Wu",
+      "Wenliang Zhang",
+      "Teguh Citra Asmara",
+      "Zhixiang Hu",
+      "Emil S. Bozin",
+      "Yimei Zhu",
+      "Thorsten Schmitt",
+      "Gabriel Kotliar",
+      "Cedomir Petrovic"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2022,
+    "date": "2022-03-08",
+    "online_date": "2022-02-21",
+    "journal": "Chemistry of Materials",
+    "volume": "34",
+    "pages": "2025-2033",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1021/acs.chemmater.1c02569",
+      "https://openalex.org/W4213177287",
+      "sources/zhang-crossref-matched.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.105.115105",
+    "title": "Doping dependence of the electron-phonon coupling in two families of bilayer superconducting cuprates",
+    "raw_title": "Doping dependence of the electron-phonon coupling in two families of bilayer superconducting cuprates",
+    "authors": [
+      "Yingying Peng",
+      "Leonardo Martinelli",
+      "Qizhi Li",
+      "Matteo Rossi",
+      "Matteo Mitrano",
+      "Riccardo Arpaia",
+      "Marco Moretti Sala",
+      "Qiang Gao",
+      "Xuefei Guo",
+      "Gabriella Maria De Luca",
+      "Andrew Walters",
+      "Abhishek Nag",
+      "Andi Barbour",
+      "Genda Gu",
+      "Jonathan Pelliciari",
+      "Nicholas B. Brookes",
+      "Peter Abbamonte",
+      "Marco Salluzzo",
+      "Xingjiang Zhou",
+      "Ke-Jin Zhou",
+      "Valentina Bisogni",
+      "Lucio Braicovich",
+      "Steven Johnston",
+      "Giacomo Ghiringhelli"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-03-04",
+    "online_date": "2022-03-04",
+    "journal": "Physical Review B",
+    "volume": "105",
+    "pages": "115105",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.105.115105",
+      "https://openalex.org/W3213350318",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1107/s1600577522000601",
+    "title": "I21: an advanced high-resolution resonant inelastic X-ray scattering beamline at Diamond Light Source",
+    "raw_title": "I21: an advanced high-resolution resonant inelastic X-ray scattering beamline at Diamond Light Source",
+    "authors": [
+      "Ke-Jin Zhou",
+      "Andrew Walters",
+      "Mirian Garcia-Fernandez",
+      "Thomas Rice",
+      "Matthew Hand",
+      "Abhishek Nag",
+      "Jiemin Li",
+      "Stefano Agrestini",
+      "Peter Garland",
+      "Hongchang Wang",
+      "Simon Alcock",
+      "Ioana Nistea",
+      "Brian Nutter",
+      "Nicholas Rubies",
+      "Giles Knap",
+      "Martin Gaughran",
+      "Fajin Yuan",
+      "Peter Chang",
+      "John Emmins",
+      "George Howell"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-03-01",
+    "online_date": "2022-02-22",
+    "journal": "Journal of Synchrotron Radiation",
+    "volume": "29",
+    "pages": "563-580",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1107/s1600577522000601",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1002/adma.202109144",
+    "title": "Multiferroic‐Enabled Magnetic‐Excitons in 2D Quantum‐Entangled Van der Waals Antiferromagnet NiI2",
+    "raw_title": "Multiferroic‐Enabled Magnetic‐Excitons in 2D Quantum‐Entangled Van der Waals Antiferromagnet NiI<sub>2</sub>",
+    "authors": [
+      "Suhan Son",
+      "Youjin Lee",
+      "Jae Ha Kim",
+      "Beom Hyun Kim",
+      "Chaebin Kim",
+      "Woongki Na",
+      "Hwiin Ju",
+      "Sudong Park",
+      "Abhishek Nag",
+      "Ke‐Jin Zhou",
+      "Young‐Woo Son",
+      "Hyeongdo Kim",
+      "Woo‐Suk Noh",
+      "Jae‐Hoon Park",
+      "Jong Seok Lee",
+      "Hyeonsik Cheong",
+      "Jae Hoon Kim",
+      "Je‐Geun Park"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022-03",
+    "online_date": "2022-01-20",
+    "journal": "Advanced Materials",
+    "volume": "34",
+    "pages": "2109144",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1002/adma.202109144",
+      "https://openalex.org/W4200438218",
+      "sources/crossref-extra-02.json"
+    ]
+  },
+  {
+    "doi": "10.1039/d1ee02237g",
+    "title": "Detection of trapped molecular O 2 in a charged Li-rich cathode by Neutron PDF",
+    "raw_title": "Detection of trapped molecular O\n                    <sub>2</sub>\n                    in a charged Li-rich cathode by Neutron PDF",
+    "authors": [
+      "Robert A. House",
+      "Helen Y. Playford",
+      "Ronald I. Smith",
+      "Jennifer Holter",
+      "Ian Griffiths",
+      "Ke-Jin Zhou",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2022,
+    "date": "2022",
+    "online_date": "2022",
+    "journal": "Energy & Environmental Science",
+    "volume": "15",
+    "pages": "376-383",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1039/d1ee02237g",
+      "https://openalex.org/W4200444447",
+      "sources/crossref-extra-05.json",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevx.11.041052",
+    "title": "Probing Electron-Phonon Interactions Away from the Fermi Level with Resonant Inelastic X-Ray Scattering",
+    "raw_title": "Probing Electron-Phonon Interactions Away from the Fermi Level with Resonant Inelastic X-Ray Scattering",
+    "authors": [
+      "C. D. Dashwood",
+      "A. Geondzhian",
+      "J. G. Vale",
+      "A. C. Pakpour-Tabrizi",
+      "C. A. Howard",
+      "Q. Faure",
+      "L. S. I. Veiga",
+      "D. Meyers",
+      "S. G. Chiuzbăian",
+      "A. Nicolaou",
+      "N. Jaouen",
+      "R. B. Jackman",
+      "A. Nag",
+      "M. García-Fernández",
+      "Ke-Jin Zhou",
+      "A. C. Walters",
+      "K. Gilmore",
+      "D. F. McMorrow",
+      "M. P. M. Dean"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-12-15",
+    "journal": "Physical Review X",
+    "volume": "11",
+    "pages": "041052",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W3206442183"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.104.l220505",
+    "title": "Orbital and spin character of doped carriers in infinite-layer nickelates",
+    "raw_title": "Orbital and spin character of doped carriers in infinite-layer nickelates",
+    "authors": [
+      "M. Rossi",
+      "H. Lu",
+      "A. Nag",
+      "D. Li",
+      "M. Osada",
+      "K. Lee",
+      "B. Y. Wang",
+      "S. Agrestini",
+      "M. Garcia-Fernandez",
+      "J. J. Kas",
+      "Y.-D. Chuang",
+      "Z. X. Shen",
+      "H. Y. Hwang",
+      "B. Moritz",
+      "Ke-Jin Zhou",
+      "T. P. Devereaux",
+      "W. S. Lee"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-12-08",
+    "journal": "Physical Review B",
+    "volume": "104",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W3095635427"
+    ]
+  },
+  {
+    "doi": "10.1126/science.abd7726",
+    "title": "Magnetic excitations in infinite-layer nickelates",
+    "raw_title": "Magnetic excitations in infinite-layer nickelates",
+    "authors": [
+      "H. Lu",
+      "M. Rossi",
+      "A. Nag",
+      "M. Osada",
+      "D. F. Li",
+      "K. Lee",
+      "B. Y. Wang",
+      "M. Garcia-Fernandez",
+      "S. Agrestini",
+      "Z. X. Shen",
+      "E. M. Been",
+      "B. Moritz",
+      "T. P. Devereaux",
+      "J. Zaanen",
+      "H. Y. Hwang",
+      "Ke-Jin Zhou",
+      "W. S. Lee"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-07-09",
+    "online_date": "",
+    "journal": "Science",
+    "volume": "373",
+    "pages": "213-216",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1126/science.abd7726",
+      "https://openalex.org/W3128903309",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1126/sciadv.abg7394",
+    "title": "Charge order lock-in by electron-phonon coupling in La 1.675 Eu 0.2 Sr 0.125 CuO 4",
+    "raw_title": "Charge order lock-in by electron-phonon coupling in La\n            <sub>1.675</sub>\n            Eu\n            <sub>0.2</sub>\n            Sr\n            <sub>0.125</sub>\n            CuO\n            <sub>4</sub>",
+    "authors": [
+      "Qisi Wang",
+      "Karin von Arx",
+      "Masafumi Horio",
+      "Deepak John Mukkattukavil",
+      "Julia Küspert",
+      "Yasmine Sassa",
+      "Thorsten Schmitt",
+      "Abhishek Nag",
+      "Sunseng Pyon",
+      "Tomohiro Takayama",
+      "Hidenori Takagi",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Johan Chang"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-07-02",
+    "online_date": "",
+    "journal": "Science Advances",
+    "volume": "7",
+    "pages": "eabg7394",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1126/sciadv.abg7394",
+      "https://openalex.org/W3114172785",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.103.235159",
+    "title": "Evolution of the electronic structure in Ta2NiSe5 across the structural transition revealed by resonant inelastic x-ray scattering",
+    "raw_title": "Evolution of the electronic structure in Ta2NiSe5 across the structural transition revealed by resonant inelastic x-ray scattering",
+    "authors": [
+      "Haiyu Lu",
+      "Matteo Rossi",
+      "Jung-ho Kim",
+      "Hasan Yavas",
+      "Ayman Said",
+      "Abhishek Nag",
+      "Mirian Garcia-Fernandez",
+      "Stefano Agrestini",
+      "Ke-Jin Zhou",
+      "Chunjing Jia",
+      "Brian Moritz",
+      "Thomas P. Devereaux",
+      "Zhi-Xun Shen",
+      "Wei-Sheng Lee"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-06-25",
+    "journal": "Physical Review B",
+    "volume": "103",
+    "pages": "",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W3166692335"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.103.224427",
+    "title": "Dynamical spin susceptibility in La2CuO4 studied by resonant inelastic x-ray scattering",
+    "raw_title": "Dynamical spin susceptibility in \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mrow><mml:msub><mml:mi>La</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi>CuO</mml:mi><mml:mn>4</mml:mn></mml:msub></mml:mrow></mml:math>\n studied by resonant inelastic x-ray scattering",
+    "authors": [
+      "H. C. Robarts",
+      "M. García-Fernández",
+      "J. Li",
+      "A. Nag",
+      "A. C. Walters",
+      "N. E. Headings",
+      "S. M. Hayden",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-06-21",
+    "online_date": "2021-06-21",
+    "journal": "Physical Review B",
+    "volume": "103",
+    "pages": "224427",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.103.224427",
+      "https://openalex.org/W3088256458",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-021-23317-3",
+    "title": "Evolution of spin excitations from bulk to monolayer FeSe",
+    "raw_title": "Evolution of spin excitations from bulk to monolayer FeSe",
+    "authors": [
+      "Jonathan Pelliciari",
+      "Seher Karakuzu",
+      "Qi Song",
+      "Riccardo Arpaia",
+      "Abhishek Nag",
+      "Matteo Rossi",
+      "Jiemin Li",
+      "Tianlun Yu",
+      "Xiaoyang Chen",
+      "Rui Peng",
+      "Mirian García-Fernández",
+      "Andrew C. Walters",
+      "Qisi Wang",
+      "Jun Zhao",
+      "Giacomo Ghiringhelli",
+      "Donglai Feng",
+      "Thomas A. Maier",
+      "Ke-Jin Zhou",
+      "Steven Johnston",
+      "Riccardo Comin"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-05-25",
+    "online_date": "2021-05-25",
+    "journal": "Nature Communications",
+    "volume": "12",
+    "pages": "3122",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-021-23317-3",
+      "https://openalex.org/W3080874986",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41467-021-23154-4",
+    "title": "Covalency does not suppress O2 formation in 4d and 5d Li-rich O-redox cathodes",
+    "raw_title": "Covalency does not suppress O2 formation in 4d and 5d Li-rich O-redox cathodes",
+    "authors": [
+      "Robert A. House",
+      "John-Joseph Marie",
+      "Joohyuk Park",
+      "Gregory J. Rees",
+      "Stefano Agrestini",
+      "Abhishek Nag",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-05-20",
+    "online_date": "2021-05-20",
+    "journal": "Nature Communications",
+    "volume": "12",
+    "pages": "2975",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41467-021-23154-4",
+      "https://openalex.org/W3160071527",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.126.106401",
+    "title": "Unraveling the Orbital Physics in a Canonical Orbital System KCuF3",
+    "raw_title": "Unraveling the Orbital Physics in a Canonical Orbital System \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msub><mml:mrow><mml:mi>KCuF</mml:mi></mml:mrow><mml:mrow><mml:mn>3</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math>",
+    "authors": [
+      "Jiemin Li",
+      "Lei Xu",
+      "Mirian Garcia-Fernandez",
+      "Abhishek Nag",
+      "H. C. Robarts",
+      "A. C. Walters",
+      "X. Liu",
+      "Jianshi Zhou",
+      "Krzysztof Wohlfeld",
+      "Jeroen van den Brink",
+      "Hong Ding",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-03-09",
+    "online_date": "2021-03-09",
+    "journal": "Physical Review Letters",
+    "volume": "126",
+    "pages": "106401",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.126.106401",
+      "https://openalex.org/W3094580376",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.126.087001",
+    "title": "Strong Superexchange in a d 9 − δ Nickelate Revealed by Resonant Inelastic X-Ray Scattering",
+    "raw_title": "Strong Superexchange in a d 9 − δ Nickelate Revealed by Resonant Inelastic X-Ray Scattering",
+    "authors": [
+      "J. Q. Lin",
+      "P. Villar Arribi",
+      "G. Fabbris",
+      "A. S. Botana",
+      "D. Meyers",
+      "H. Miao",
+      "Y. Shen",
+      "D. G. Mazzone",
+      "J. Feng",
+      "S. G. Chiuzbăian",
+      "A. Nag",
+      "A. C. Walters",
+      "M. García-Fernández",
+      "Ke-Jin Zhou",
+      "J. Pelliciari",
+      "I. Jarrige",
+      "J. W. Freeland",
+      "Junjie Zhang",
+      "J. F. Mitchell",
+      "V. Bisogni",
+      "X. Liu",
+      "M. R. Norman",
+      "M. P. M. Dean"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-02-22",
+    "journal": "Physical Review Letters",
+    "volume": "126",
+    "pages": "087001",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W3059869907"
+    ]
+  },
+  {
+    "doi": "10.1088/1361-648x/abc4d2",
+    "title": "Resonant inelastic x-ray spectroscopy on UO2 as a test case for actinide materials",
+    "raw_title": "Resonant inelastic x-ray spectroscopy on UO<sub>2</sub> as a test case for actinide materials",
+    "authors": [
+      "G H Lander",
+      "M Sundermann",
+      "R Springell",
+      "A C Walters",
+      "A Nag",
+      "M Garcia-Fernandez",
+      "K J Zhou",
+      "G van der Laan",
+      "R Caciuffo"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-02-10",
+    "online_date": "2020-11-11",
+    "journal": "Journal of Physics: Condensed Matter",
+    "volume": "33",
+    "pages": "06LT01",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1088/1361-648x/abc4d2",
+      "https://openalex.org/W3093678629",
+      "sources/crossref-extra-03.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41535-021-00311-y",
+    "title": "Long-ranged Cu-based order with $$d_{z^2}$$ orbital character at a YBa2Cu3O7/ manganite interface",
+    "raw_title": "Long-ranged Cu-based order with $$d_{z^2}$$ orbital character at a YBa2Cu3O7/ manganite interface",
+    "authors": [
+      "Roxana Gaina",
+      "Christopher W. Nicholson",
+      "Maxime Rumo",
+      "Subhrangsu Sarkar",
+      "Jarji Khmaladze",
+      "Eugenio Paris",
+      "Yi Tseng",
+      "Wenliang Zhang",
+      "Teguh C. Asmara",
+      "Daniel McNally",
+      "Cinthia Piamonteze",
+      "Eugen Weschke",
+      "Thorsten Schmitt",
+      "Claude Monney",
+      "Christian Bernhard"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2021,
+    "date": "2021-02-10",
+    "online_date": "2021-02-10",
+    "journal": "npj Quantum Materials",
+    "volume": "6",
+    "pages": "12",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41535-021-00311-y",
+      "sources/zhang-crossref-matched.json"
+    ]
+  },
+  {
+    "doi": "10.1016/j.physc.2020.1353810",
+    "title": "Crystalline and magnetic structure of Ba2CuO3+δ investigated by x-ray absorption spectroscopy and resonant inelastic x-ray scattering",
+    "raw_title": "Crystalline and magnetic structure of Ba<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si17.svg\"><mml:msub><mml:mrow/><mml:mn>2</mml:mn></mml:msub></mml:math>CuO<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si18.svg\"><mml:msub><mml:mrow/><mml:mrow><mml:mn>3</mml:mn><mml:mo>+</mml:mo><mml:mi>δ</mml:mi></mml:mrow></mml:msub></mml:math> investigated by x-ray absorption spectroscopy and resonant inelastic x-ray scattering",
+    "authors": [
+      "Roberto Fumagalli",
+      "Abhishek Nag",
+      "Stefano Agrestini",
+      "Mirian Garcia-Fernandez",
+      "Andrew C. Walters",
+      "Davide Betto",
+      "Nicholas B. Brookes",
+      "Lucio Braicovich",
+      "Ke-Jin Zhou",
+      "Giacomo Ghiringhelli",
+      "Marco Moretti Sala"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-02",
+    "online_date": "",
+    "journal": "Physica C: Superconductivity and its Applications",
+    "volume": "581",
+    "pages": "1353810",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1016/j.physc.2020.1353810",
+      "https://openalex.org/W3018716416",
+      "sources/crossref-extra-04.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41567-020-0993-7",
+    "title": "Spectroscopic fingerprint of charge order melting driven by quantum fluctuations in a cuprate",
+    "raw_title": "Spectroscopic fingerprint of charge order melting driven by quantum fluctuations in a cuprate",
+    "authors": [
+      "W. S. Lee",
+      "Ke-Jin Zhou",
+      "M. Hepting",
+      "J. Li",
+      "A. Nag",
+      "A. C. Walters",
+      "M. Garcia-Fernandez",
+      "H. C. Robarts",
+      "M. Hashimoto",
+      "H. Lu",
+      "B. Nosarzewski",
+      "D. Song",
+      "H. Eisaki",
+      "Z. X. Shen",
+      "B. Moritz",
+      "J. Zaanen",
+      "T. P. Devereaux"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2021,
+    "date": "2021-01",
+    "online_date": "2020-08-31",
+    "journal": "Nature Physics",
+    "volume": "17",
+    "pages": "53-57",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41567-020-0993-7",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1021/jacs.0c10270",
+    "title": "Redox Chemistry and the Role of Trapped Molecular O2 in Li-Rich Disordered Rocksalt Oxyfluoride Cathodes",
+    "raw_title": "Redox Chemistry and the Role of Trapped Molecular O2 in Li-Rich Disordered Rocksalt Oxyfluoride Cathodes",
+    "authors": [
+      "Ryan Sharpe",
+      "Robert A. House",
+      "Matt J. Clarke",
+      "Dominic Förstermann",
+      "John-Joseph Marie",
+      "Giannantonio Cibin",
+      "Ke-Jin Zhou",
+      "Helen Y. Playford",
+      "Peter G. Bruce",
+      "M. Saiful Islam"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-12-15",
+    "journal": "Journal of the American Chemical Society",
+    "volume": "142",
+    "pages": "21799–21809",
+    "priority": 1,
+    "sources": [
+      "https://openalex.org/W3113072859"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.125.257002",
+    "title": "Detection of Acoustic Plasmons in Hole-Doped Lanthanum and Bismuth Cuprate Superconductors Using Resonant Inelastic X-Ray Scattering",
+    "raw_title": "Detection of Acoustic Plasmons in Hole-Doped Lanthanum and Bismuth Cuprate Superconductors Using Resonant Inelastic X-Ray Scattering",
+    "authors": [
+      "Abhishek Nag",
+      "M. Zhu",
+      "Matías Bejas",
+      "J. Li",
+      "H. C. Robarts",
+      "Hiroyuki Yamase",
+      "A. N. Petsch",
+      "D. Song",
+      "H. Eisaki",
+      "A. C. Walters",
+      "M. García-Fernández",
+      "Andrés Greco",
+      "S. M. Hayden",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-12-14",
+    "online_date": "2020-12-14",
+    "journal": "Physical Review Letters",
+    "volume": "125",
+    "pages": "257002",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.125.257002",
+      "https://openalex.org/W3111619366",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1073/pnas.2012043117",
+    "title": "Strain engineering of the charge and spin-orbital interactions in Sr 2 IrO 4",
+    "raw_title": "Strain engineering of the charge and spin-orbital interactions in Sr\n                    <sub>2</sub>\n                    IrO\n                    <sub>4</sub>",
+    "authors": [
+      "Eugenio Paris",
+      "Yi Tseng",
+      "Ekaterina M. Pärschke",
+      "Wenliang Zhang",
+      "Mary H. Upton",
+      "Anna Efimenko",
+      "Katharina Rolfs",
+      "Daniel E. McNally",
+      "Laura Maurel",
+      "Muntaser Naamneh",
+      "Marco Caputo",
+      "Vladimir N. Strocov",
+      "Zhiming Wang",
+      "Diego Casa",
+      "Christof W. Schneider",
+      "Ekaterina Pomjakushina",
+      "Krzysztof Wohlfeld",
+      "Milan Radovic",
+      "Thorsten Schmitt"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2020,
+    "date": "2020-10-06",
+    "online_date": "2020-09-21",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "117",
+    "pages": "24764-24770",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1073/pnas.2012043117",
+      "https://openalex.org/W3087736028",
+      "sources/zhang-crossref-matched.json",
+      "sources/zhang-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41560-020-00697-2",
+    "title": "First-cycle voltage hysteresis in Li-rich 3d cathodes associated with molecular O2 trapped in the bulk",
+    "raw_title": "First-cycle voltage hysteresis in Li-rich 3d cathodes associated with molecular O2 trapped in the bulk",
+    "authors": [
+      "Robert A. House",
+      "Gregory J. Rees",
+      "Miguel A. Pérez-Osorio",
+      "John-Joseph Marie",
+      "Edouard Boivin",
+      "Alex W. Robertson",
+      "Abhishek Nag",
+      "Mirian Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-09-21",
+    "online_date": "2020-09-21",
+    "journal": "Nature Energy",
+    "volume": "5",
+    "pages": "777-785",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41560-020-00697-2",
+      "https://openalex.org/W3089194384",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1107/s1600577520008607",
+    "title": "hv 2-concept breaks the photon-count limit of RIXS instrumentation",
+    "raw_title": "<i>hv</i>\n                  <sup>2</sup>-concept breaks the photon-count limit of RIXS instrumentation",
+    "authors": [
+      "Ke-Jin Zhou",
+      "Satoshi Matsuyama",
+      "Vladimir N. Strocov"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-09-01",
+    "online_date": "2020-08-05",
+    "journal": "Journal of Synchrotron Radiation",
+    "volume": "27",
+    "pages": "1235-1239",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1107/s1600577520008607",
+      "https://openalex.org/W3047011459",
+      "sources/zhou-crossref-matched.json",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41586-020-2520-5",
+    "title": "Coherent many-body exciton in van der Waals antiferromagnet NiPS3",
+    "raw_title": "Coherent many-body exciton in van der Waals antiferromagnet NiPS3",
+    "authors": [
+      "Soonmin Kang",
+      "Kangwon Kim",
+      "Beom Hyun Kim",
+      "Jonghyeon Kim",
+      "Kyung Ik Sim",
+      "Jae-Ung Lee",
+      "Sungmin Lee",
+      "Kisoo Park",
+      "Seokhwan Yun",
+      "Taehun Kim",
+      "Abhishek Nag",
+      "Andrew Walters",
+      "Mirian Garcia-Fernandez",
+      "Jiemin Li",
+      "Laurent Chapon",
+      "Ke-Jin Zhou",
+      "Young-Woo Son",
+      "Jae Hoon Kim",
+      "Hyeonsik Cheong",
+      "Je-Geun Park"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-07-30",
+    "online_date": "2020-07-20",
+    "journal": "Nature",
+    "volume": "583",
+    "pages": "785-789",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41586-020-2520-5",
+      "https://openalex.org/W3043577892",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1073/pnas.2001755117",
+    "title": "Multiorbital charge-density wave excitations and concomitant phonon anomalies in Bi 2 Sr 2 LaCuO 6+δ",
+    "raw_title": "Multiorbital charge-density wave excitations and concomitant phonon anomalies in Bi\n                    <sub>2</sub>\n                    Sr\n                    <sub>2</sub>\n                    LaCuO\n                    <sub>6+δ</sub>",
+    "authors": [
+      "Jiemin Li",
+      "Abhishek Nag",
+      "Jonathan Pelliciari",
+      "Hannah Robarts",
+      "Andrew Walters",
+      "Mirian Garcia-Fernandez",
+      "Hiroshi Eisaki",
+      "Dongjoon Song",
+      "Hong Ding",
+      "Steven Johnston",
+      "Riccardo Comin",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-07-14",
+    "online_date": "2020-06-25",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "117",
+    "pages": "16219-16225",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1073/pnas.2001755117",
+      "https://openalex.org/W3037462053",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.124.207005",
+    "title": "Strongly Correlated Charge Density Wave in La 2 − x Sr x CuO 4 Evidenced by Doping-Dependent Phonon Anomaly",
+    "raw_title": "Strongly Correlated Charge Density Wave in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mrow>\n                            <mml:mi>La</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mn>2</mml:mn>\n                            <mml:mo>−</mml:mo>\n                            <mml:mi>x</mml:mi>\n                          </mml:mrow>\n                        </mml:msub>\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mrow>\n                              <mml:mi>Sr</mml:mi>\n                            </mml:mrow>\n                            <mml:mrow>\n                              <mml:mi>x</mml:mi>\n                            </mml:mrow>\n                          </mml:msub>\n                        </mml:mrow>\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mrow>\n                              <mml:mi>CuO</mml:mi>\n                            </mml:mrow>\n                            <mml:mrow>\n                              <mml:mn>4</mml:mn>\n                            </mml:mrow>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:mrow>\n                    </mml:math>\n                    Evidenced by Doping-Dependent Phonon Anomaly",
+    "authors": [
+      "J. Q. Lin",
+      "H. Miao",
+      "D. G. Mazzone",
+      "G. D. Gu",
+      "A. Nag",
+      "A. C. Walters",
+      "M. García-Fernández",
+      "A. Barbour",
+      "J. Pelliciari",
+      "I. Jarrige",
+      "M. Oda",
+      "K. Kurosawa",
+      "N. Momono",
+      "Ke-Jin Zhou",
+      "V. Bisogni",
+      "X. Liu",
+      "M. P. M. Dean"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-05-21",
+    "online_date": "2020-05-21",
+    "journal": "Physical Review Letters",
+    "volume": "124",
+    "pages": "207005",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.124.207005",
+      "https://openalex.org/W3027435767",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.124.187002",
+    "title": "High-Temperature Charge-Stripe Correlations in La1.675Eu0.2Sr0.125CuO4",
+    "raw_title": "High-Temperature Charge-Stripe Correlations in \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msub><mml:mrow><mml:mi>La</mml:mi></mml:mrow><mml:mrow><mml:mn>1.675</mml:mn></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>Eu</mml:mi></mml:mrow><mml:mrow><mml:mn>0.2</mml:mn></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>Sr</mml:mi></mml:mrow><mml:mrow><mml:mn>0.125</mml:mn></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>CuO</mml:mi></mml:mrow><mml:mrow><mml:mn>4</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math>",
+    "authors": [
+      "Qisi Wang",
+      "M. Horio",
+      "K. von Arx",
+      "Y. Shen",
+      "D. John Mukkattukavil",
+      "Y. Sassa",
+      "O. Ivashko",
+      "C. E. Matt",
+      "S. Pyon",
+      "T. Takayama",
+      "H. Takagi",
+      "T. Kurosawa",
+      "N. Momono",
+      "M. Oda",
+      "T. Adachi",
+      "S. M. Haidar",
+      "Y. Koike",
+      "Y. Tseng",
+      "W. Zhang",
+      "J. Zhao",
+      "K. Kummer",
+      "M. Garcia-Fernandez",
+      "Ke-Jin Zhou",
+      "N. B. Christensen",
+      "H. M. Rønnow",
+      "T. Schmitt",
+      "J. Chang"
+    ],
+    "tags": [
+      "zhang",
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-05-07",
+    "online_date": "2020-05-07",
+    "journal": "Physical Review Letters",
+    "volume": "124",
+    "pages": "187002",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.124.187002",
+      "https://openalex.org/W2990353408",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41563-019-0585-z",
+    "title": "Electronic structure of the parent compound of superconducting infinite-layer nickelates",
+    "raw_title": "Electronic structure of the parent compound of superconducting infinite-layer nickelates",
+    "authors": [
+      "M. Hepting",
+      "D. Li",
+      "C. J. Jia",
+      "H. Lu",
+      "E. Paris",
+      "Y. Tseng",
+      "X. Feng",
+      "M. Osada",
+      "E. Been",
+      "Y. Hikita",
+      "Y.-D. Chuang",
+      "Z. Hussain",
+      "Ke-Jin Zhou",
+      "A. Nag",
+      "M. Garcia-Fernandez",
+      "M. Rossi",
+      "H. Y. Huang",
+      "D. J. Huang",
+      "Z. X. Shen",
+      "T. Schmitt",
+      "H. Y. Hwang",
+      "B. Moritz",
+      "J. Zaanen",
+      "T. P. Devereaux",
+      "W. S. Lee"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-04-01",
+    "online_date": "2020-01-20",
+    "journal": "Nature Materials",
+    "volume": "19",
+    "pages": "381-385",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41563-019-0585-z",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevlett.124.067202",
+    "title": "Many-Body Physics of Single and Double Spin-Flip Excitations in NiO",
+    "raw_title": "Many-Body Physics of Single and Double Spin-Flip Excitations in NiO",
+    "authors": [
+      "Abhishek Nag",
+      "H. C. Robarts",
+      "F. Wenzel",
+      "J. Li",
+      "Hebatalla Elnaggar",
+      "Ru-Pan Wang",
+      "A. C. Walters",
+      "M. García-Fernández",
+      "F. M. F. de Groot",
+      "M. W. Haverkort",
+      "Ke-Jin Zhou"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-02-13",
+    "online_date": "2020-02-13",
+    "journal": "Physical Review Letters",
+    "volume": "124",
+    "pages": "067202",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevlett.124.067202",
+      "https://openalex.org/W3006505829",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  },
+  {
+    "doi": "10.1103/physrevb.101.020507",
+    "title": "Uniaxial c -axis pressure effects on the underdoped superconductor BaFe2(As0.72P0.28)2",
+    "raw_title": "Uniaxial \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi>c</mml:mi></mml:math>\n-axis pressure effects on the underdoped superconductor \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:msub><mml:mi>BaFe</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mi>As</mml:mi><mml:mrow><mml:mn>0.72</mml:mn></mml:mrow></mml:msub><mml:msub><mml:mi mathvariant=\"normal\">P</mml:mi><mml:mrow><mml:mn>0.28</mml:mn></mml:mrow></mml:msub><mml:msub><mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msub></mml:mrow></mml:math>",
+    "authors": [
+      "Ding Hu",
+      "David W. Tam",
+      "Wenliang Zhang",
+      "Yuan Wei",
+      "Robert Georgii",
+      "Björn Pedersen",
+      "Alfonso Chacon Roldan",
+      "Pengcheng Dai"
+    ],
+    "tags": [
+      "zhang"
+    ],
+    "year": 2020,
+    "date": "2020-01-28",
+    "online_date": "2020-01-28",
+    "journal": "Physical Review B",
+    "volume": "101",
+    "pages": "020507",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1103/physrevb.101.020507",
+      "https://openalex.org/W2999590990",
+      "sources/crossref-extra-15.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41586-019-1854-3",
+    "title": "Superstructure control of first-cycle voltage hysteresis in oxygen-redox cathodes",
+    "raw_title": "Superstructure control of first-cycle voltage hysteresis in oxygen-redox cathodes",
+    "authors": [
+      "Robert A. House",
+      "Urmimala Maitra",
+      "Miguel A. Pérez-Osorio",
+      "Juan G. Lozano",
+      "Liyu Jin",
+      "James W. Somerville",
+      "Laurent C. Duda",
+      "Abhishek Nag",
+      "Andrew Walters",
+      "Ke-Jin Zhou",
+      "Matthew R. Roberts",
+      "Peter G. Bruce"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-01-23",
+    "online_date": "2019-12-09",
+    "journal": "Nature",
+    "volume": "577",
+    "pages": "502-508",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41586-019-1854-3",
+      "sources/crossref-superstructure.json"
+    ]
+  },
+  {
+    "doi": "10.1038/s41535-019-0205-9",
+    "title": "Doping evolution of the charge excitations and electron correlations in electron-doped superconducting La2−xCexCuO4",
+    "raw_title": "Doping evolution of the charge excitations and electron correlations in electron-doped superconducting La2−xCexCuO4",
+    "authors": [
+      "Jiaqi Lin",
+      "Jie Yuan",
+      "Kui Jin",
+      "Zhiping Yin",
+      "Gang Li",
+      "Ke-Jin Zhou",
+      "Xingye Lu",
+      "Marcus Dantz",
+      "Thorsten Schmitt",
+      "Hong Ding",
+      "Haizhong Guo",
+      "Mark P. M. Dean",
+      "Xuerong Liu"
+    ],
+    "tags": [
+      "zhou"
+    ],
+    "year": 2020,
+    "date": "2020-01-17",
+    "online_date": "2020-01-17",
+    "journal": "npj Quantum Materials",
+    "volume": "5",
+    "pages": "4",
+    "priority": 2,
+    "sources": [
+      "https://api.crossref.org/works/10.1038/s41535-019-0205-9",
+      "sources/zhou-crossref-orcid.json"
+    ]
+  }
+]
